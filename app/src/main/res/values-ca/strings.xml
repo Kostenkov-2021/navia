@@ -566,5 +566,18 @@
     <string name="content_description_explore_map_hint">Explora. Mantén i mou el dit per llegir el mapa.</string>
     <string name="hint_double_tap_options">Aixeca el dit i fes doble toc per a opcions.</string>
     <string name="whats_new_title">Novetats</string>
-    <string name="whats_new_message">Dades de mapa noves: els mapes s’han refet amb dades més recents. Quan el mapa del lloc on ets està desactualitzat, apareix el botó Actualitza el mapa a la pantalla del mapa. Els teus punts, preferits i llocs reanomenats es conserven.\n\nSimulació del so: sons més variats, inclosos avions a prop dels aeroports.</string>
+    <string name="whats_new_message">Llocs d\'altres aplicacions: comparteix amb Navia un lloc o un enllaç de mapa de Google Maps, OpenStreetMap o una altra aplicació i mostra\'l al mapa o desa\'l com a punt.\n\nAfegeix un punt: ara pots escriure les coordenades en lloc d\'utilitzar el GPS.</string>
+    <string name="shared_place_title">Lloc d\'una altra aplicació</string>
+    <string name="shared_place_show">Mostra al mapa</string>
+    <string name="shared_place_save">Desa com a punt</string>
+    <string name="shared_place_default_name">Lloc compartit</string>
+    <string name="shared_place_not_found">No s\'ha trobat cap lloc. Comparteix un enllaç o text amb coordenades, per exemple un enllaç geo: o d\'Google Maps.</string>
+    <string name="shared_place_resolving">Cercant el lloc…</string>
+    <string name="shared_place_resolve_failed">No s\'ha pogut llegir el lloc d\'aquest enllaç. Comprova la connexió a internet o comparteix les coordenades.</string>
+    <string name="enter_coordinates_instead">Introdueix coordenades en lloc del GPS</string>
+    <string name="use_gps_instead">Utilitza la ubicació GPS</string>
+    <string name="hint_latitude">Latitud</string>
+    <string name="hint_longitude">Longitud</string>
+    <string name="error_invalid_latitude">La latitud ha de ser un número entre -90 i 90.</string>
+    <string name="error_invalid_longitude">La longitud ha de ser un número entre -180 i 180.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Keşfet. Haritayı okumak için parmağınızı basılı tutup kaydırın.</string>
     <string name="hint_double_tap_options">Seçenekler için parmağınızı kaldırıp iki kez dokunun.</string>
     <string name="whats_new_title">Yenilikler</string>
-    <string name="whats_new_message">Yeni harita verileri: haritalar daha yeni verilerle yeniden oluşturuldu. Bulunduğunuz yerin haritası eskiyse harita ekranında Haritayı güncelle düğmesi görünür. Kendi noktalarınız, favorileriniz ve yeniden adlandırdığınız yerler korunur.\n\nSes canlandırma: havalimanlarının yakınındaki uçaklar dahil daha çeşitli sesler.</string>
+    <string name="whats_new_message">Diğer uygulamalardan yerler: Google Maps, OpenStreetMap veya başka bir uygulamadan bir yeri ya da harita bağlantısını Navia ile paylaşın, ardından haritada gösterin veya nokta olarak kaydedin.\n\nNokta ekle: artık GPS kullanmak yerine koordinatları yazabilirsiniz.</string>
+    <string name="shared_place_title">Başka bir uygulamadan yer</string>
+    <string name="shared_place_show">Haritada göster</string>
+    <string name="shared_place_save">Nokta olarak kaydet</string>
+    <string name="shared_place_default_name">Paylaşılan yer</string>
+    <string name="shared_place_not_found">Yer bulunamadı. Koordinat içeren bir bağlantı veya metin paylaşın, örneğin geo: bağlantısı ya da Google Maps bağlantısı.</string>
+    <string name="shared_place_resolving">Yer aranıyor…</string>
+    <string name="shared_place_resolve_failed">Bu bağlantıdan yer okunamadı. İnternet bağlantınızı kontrol edin veya bunun yerine koordinatları paylaşın.</string>
+    <string name="enter_coordinates_instead">GPS yerine koordinat gir</string>
+    <string name="use_gps_instead">GPS konumunu kullan</string>
+    <string name="hint_latitude">Enlem</string>
+    <string name="hint_longitude">Boylam</string>
+    <string name="error_invalid_latitude">Enlem -90 ile 90 arasında bir sayı olmalıdır.</string>
+    <string name="error_invalid_longitude">Boylam -180 ile 180 arasında bir sayı olmalıdır.</string>
 </resources>

@@ -566,5 +566,18 @@
     <string name="content_description_explore_map_hint">Verkennen. Houd je vinger op de kaart en beweeg hem om de kaart te lezen.</string>
     <string name="hint_double_tap_options">Til op en tik twee keer voor opties.</string>
     <string name="whats_new_title">Wat is er nieuw</string>
-    <string name="whats_new_message">Nieuwe kaartgegevens: de kaarten zijn opnieuw opgebouwd uit nieuwere gegevens. Als de kaart van de plek waar je bent verouderd is, verschijnt op het kaartscherm de knop Kaart bijwerken. Je eigen punten, favorieten en hernoemde plaatsen blijven behouden.\n\nGeluidssimulatie: meer gevarieerde geluiden, waaronder vliegtuigen bij luchthavens.</string>
+    <string name="whats_new_message">Plaatsen uit andere apps: deel een plaats of kaartlink uit Google Maps, OpenStreetMap of een andere app met Navia en toon die op de kaart of sla hem op als punt.\n\nPunt toevoegen: je kunt nu de coördinaten typen in plaats van GPS te gebruiken.</string>
+    <string name="shared_place_title">Plaats uit een andere app</string>
+    <string name="shared_place_show">Toon op de kaart</string>
+    <string name="shared_place_save">Opslaan als punt</string>
+    <string name="shared_place_default_name">Gedeelde plaats</string>
+    <string name="shared_place_not_found">Geen plaats gevonden. Deel een link of tekst met coördinaten, bijvoorbeeld een geo:-link of een Google Maps-link.</string>
+    <string name="shared_place_resolving">Plaats opzoeken…</string>
+    <string name="shared_place_resolve_failed">De plaats kon niet uit deze link worden gelezen. Controleer je internetverbinding of deel de coördinaten.</string>
+    <string name="enter_coordinates_instead">Coördinaten invoeren in plaats van GPS</string>
+    <string name="use_gps_instead">GPS-locatie gebruiken</string>
+    <string name="hint_latitude">Breedtegraad</string>
+    <string name="hint_longitude">Lengtegraad</string>
+    <string name="error_invalid_latitude">De breedtegraad moet een getal tussen -90 en 90 zijn.</string>
+    <string name="error_invalid_longitude">De lengtegraad moet een getal tussen -180 en 180 zijn.</string>
 </resources>

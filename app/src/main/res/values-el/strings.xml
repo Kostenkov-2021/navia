@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Εξερεύνηση. Κρατήστε και κινήστε το δάχτυλο για να διαβάσετε τον χάρτη.</string>
     <string name="hint_double_tap_options">Σηκώστε και πατήστε δύο φορές για επιλογές.</string>
     <string name="whats_new_title">Τι νέο υπάρχει</string>
-    <string name="whats_new_message">Νέα δεδομένα χαρτών: οι χάρτες δημιουργήθηκαν ξανά από νεότερα δεδομένα. Όταν ο χάρτης της περιοχής σας είναι παλιός, εμφανίζεται στην οθόνη του χάρτη το κουμπί Ενημέρωση χάρτη. Τα δικά σας σημεία, τα αγαπημένα και τα μετονομασμένα μέρη διατηρούνται.\n\nΠροσομοίωση ήχου: πιο ποικίλοι ήχοι, μεταξύ των οποίων αεροπλάνα κοντά σε αεροδρόμια.</string>
+    <string name="whats_new_message">Τοποθεσίες από άλλες εφαρμογές: μοιραστείτε με το Navia μια τοποθεσία ή σύνδεσμο χάρτη από το Google Maps, το OpenStreetMap ή άλλη εφαρμογή και εμφανίστε την στον χάρτη ή αποθηκεύστε την ως σημείο.\n\nΠροσθήκη σημείου: μπορείτε τώρα να πληκτρολογήσετε τις συντεταγμένες αντί να χρησιμοποιήσετε GPS.</string>
+    <string name="shared_place_title">Τοποθεσία από άλλη εφαρμογή</string>
+    <string name="shared_place_show">Εμφάνιση στον χάρτη</string>
+    <string name="shared_place_save">Αποθήκευση ως σημείο</string>
+    <string name="shared_place_default_name">Κοινόχρηστη τοποθεσία</string>
+    <string name="shared_place_not_found">Δεν βρέθηκε τοποθεσία. Μοιραστείτε έναν σύνδεσμο ή κείμενο με συντεταγμένες, π.χ. σύνδεσμο geo: ή σύνδεσμο Google Maps.</string>
+    <string name="shared_place_resolving">Αναζήτηση της τοποθεσίας…</string>
+    <string name="shared_place_resolve_failed">Δεν ήταν δυνατή η ανάγνωση της τοποθεσίας από αυτόν τον σύνδεσμο. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο ή μοιραστείτε τις συντεταγμένες.</string>
+    <string name="enter_coordinates_instead">Εισαγωγή συντεταγμένων αντί για GPS</string>
+    <string name="use_gps_instead">Χρήση τοποθεσίας GPS</string>
+    <string name="hint_latitude">Γεωγραφικό πλάτος</string>
+    <string name="hint_longitude">Γεωγραφικό μήκος</string>
+    <string name="error_invalid_latitude">Το γεωγραφικό πλάτος πρέπει να είναι αριθμός από -90 έως 90.</string>
+    <string name="error_invalid_longitude">Το γεωγραφικό μήκος πρέπει να είναι αριθμός από -180 έως 180.</string>
 </resources>

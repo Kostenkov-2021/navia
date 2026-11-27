@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Khám phá. Giữ và di chuyển ngón tay để đọc bản đồ.</string>
     <string name="hint_double_tap_options">Nhấc ngón tay và nhấn đúp để xem tùy chọn.</string>
     <string name="whats_new_title">Có gì mới</string>
-    <string name="whats_new_message">Dữ liệu bản đồ mới: các bản đồ đã được tạo lại từ dữ liệu mới hơn. Khi bản đồ nơi bạn đang ở đã cũ, nút Cập nhật bản đồ sẽ xuất hiện trên màn hình bản đồ. Các điểm của riêng bạn, mục yêu thích và địa điểm đã đổi tên vẫn được giữ lại.\n\nMô phỏng âm thanh: âm thanh đa dạng hơn, gồm cả máy bay gần sân bay.</string>
+    <string name="whats_new_message">Địa điểm từ ứng dụng khác: chia sẻ địa điểm hoặc liên kết bản đồ từ Google Maps, OpenStreetMap hay ứng dụng khác tới Navia, rồi hiện trên bản đồ hoặc lưu làm điểm.\n\nThêm điểm: giờ bạn có thể nhập tọa độ thay vì dùng GPS.</string>
+    <string name="shared_place_title">Địa điểm từ ứng dụng khác</string>
+    <string name="shared_place_show">Hiện trên bản đồ</string>
+    <string name="shared_place_save">Lưu làm điểm</string>
+    <string name="shared_place_default_name">Địa điểm được chia sẻ</string>
+    <string name="shared_place_not_found">Không tìm thấy địa điểm. Hãy chia sẻ liên kết hoặc văn bản có tọa độ, ví dụ liên kết geo: hoặc liên kết Google Maps.</string>
+    <string name="shared_place_resolving">Đang tìm địa điểm…</string>
+    <string name="shared_place_resolve_failed">Không đọc được địa điểm từ liên kết này. Hãy kiểm tra kết nối internet hoặc chia sẻ tọa độ.</string>
+    <string name="enter_coordinates_instead">Nhập tọa độ thay vì GPS</string>
+    <string name="use_gps_instead">Dùng vị trí GPS</string>
+    <string name="hint_latitude">Vĩ độ</string>
+    <string name="hint_longitude">Kinh độ</string>
+    <string name="error_invalid_latitude">Vĩ độ phải là số từ -90 đến 90.</string>
+    <string name="error_invalid_longitude">Kinh độ phải là số từ -180 đến 180.</string>
 </resources>

@@ -28,6 +28,9 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.preference.PreferenceManager;
 
 import com.wikiponder.touchmap.classes.AngleListener;
+import com.wikiponder.touchmap.classes.SharedLocationParser;
+import com.wikiponder.touchmap.classes.ShortLinkResolver;
+import com.wikiponder.touchmap.classes.ui.SharedPlaceDialog;
 import com.wikiponder.touchmap.classes.db.OSMDatabaseHelper;
 import com.wikiponder.touchmap.classes.importer.ImportService;
 import com.wikiponder.touchmap.classes.boxes.BoxManifestRepository;
@@ -208,6 +211,89 @@ public class MapActivity extends BaseActivity
 		updateKeepScreenOnFlag();
 		updateRenderMapFlag();
 		showSafetyWarningIfNotAccepted();
+		if (savedInstanceState == null) handleSharedIntent(getIntent());
+	}
+
+	@Override
+	protected void onNewIntent(Intent intent) {
+		super.onNewIntent(intent);
+		setIntent(intent);
+		handleSharedIntent(intent);
+	}
+
+	// A place another app shared (see SharedLocationParser), shown once the startup notices are closed.
+	private SharedLocationParser.Result pendingSharedPlace;
+
+	/** Reads a place from a geo:/map link (ACTION_VIEW) or shared text (ACTION_SEND). */
+	private void handleSharedIntent(Intent intent) {
+		if (intent == null) return;
+		String text = null;
+		if (Intent.ACTION_VIEW.equals(intent.getAction())) text = intent.getDataString();
+		else if (Intent.ACTION_SEND.equals(intent.getAction())) text = intent.getStringExtra(Intent.EXTRA_TEXT);
+		else return;
+		setIntent(new Intent(this, MapActivity.class)); // handled: a rotation or relaunch must not show it again
+		SharedLocationParser.Result place = SharedLocationParser.parse(text);
+		if (place == null) {
+			// Google's share button sends a short link with no coordinates in it: ask Google where it leads.
+			String shortLink = SharedLocationParser.findShortLink(text);
+			if (shortLink != null) {
+				resolveShortLink(shortLink);
+			} else {
+				Toast.makeText(this, R.string.shared_place_not_found, Toast.LENGTH_LONG).show();
+			}
+			return;
+		}
+		pendingSharedPlace = place;
+		if (startupNoticesDone) showPendingSharedPlace();
+	}
+
+	private void resolveShortLink(String shortLink) {
+		Toast.makeText(this, R.string.shared_place_resolving, Toast.LENGTH_SHORT).show();
+		MyApplication.getAudioClient(this).speak(getString(R.string.shared_place_resolving));
+		new Thread(() -> {
+			SharedLocationParser.Result place = ShortLinkResolver.resolve(shortLink);
+			runOnUiThread(() -> {
+				if (isDestroyed()) return;
+				if (place == null) {
+					Toast.makeText(this, R.string.shared_place_resolve_failed, Toast.LENGTH_LONG).show();
+					return;
+				}
+				pendingSharedPlace = place;
+				if (startupNoticesDone) showPendingSharedPlace();
+			});
+		}, "short-link").start();
+	}
+
+	private void showPendingSharedPlace() {
+		SharedLocationParser.Result place = pendingSharedPlace;
+		if (place == null) return;
+		pendingSharedPlace = null;
+		new SharedPlaceDialog(this, place, new SharedPlaceDialog.Listener() {
+			@Override
+			public void onShowOnMap(Location location) {
+				showSharedPlaceOnMap(location);
+			}
+
+			@Override
+			public void onSave(Location location, String name) {
+				new Thread(() -> {
+					OSMDatabaseHelper.insertNode(null, location, name);
+					MyApplication.getMapTileManager(MapActivity.this).reloadCurrentArea();
+					runOnUiThread(() -> {
+						Toast.makeText(MapActivity.this, R.string.toast_point_added, Toast.LENGTH_SHORT).show();
+						showSharedPlaceOnMap(location);
+					});
+				}).start();
+			}
+		}).show();
+	}
+
+	private void showSharedPlaceOnMap(Location location) {
+		binding.mapView.setCenterLocation(location, false);
+		Boolean imported = MyApplication.getMapTileManager(this).isTileImportedCached(location);
+		if (imported != null && !imported) {
+			MyApplication.getAnnouncementManager(this).onUndownloadedAreaTouched(location);
+		}
 	}
 
 	/** First launch only: a modal, non-cancelable warning that the app's information can be wrong and
@@ -266,7 +352,7 @@ public class MapActivity extends BaseActivity
 	}
 
 	/** Raise when whats_new_message describes a new release's features, so updaters see it once more. */
-	private static final int WHATS_NEW_EDITION = 2;
+	private static final int WHATS_NEW_EDITION = 3;
 
 	/** Once per edition, for users updating from an older version (see showTalkBackRequiredNoticeIfFirstRun). */
 	private void showWhatsNewIfUpdated() {
@@ -302,6 +388,7 @@ public class MapActivity extends BaseActivity
 
 	private void onStartupNoticesDone() {
 		startupNoticesDone = true;
+		showPendingSharedPlace();
 		// onResume asks when the activity is resumed later (e.g. back from accessibility settings).
 		if (getLifecycle().getCurrentState().isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)) {
 			checkRequiredPermissions();
@@ -508,7 +595,8 @@ public class MapActivity extends BaseActivity
 			@Override
 			public void onAddressSelected(Location location) {
 				binding.mapView.setCenterLocation(location, false);
-				if (!MyApplication.getMapTileManager(MapActivity.this).isTileImported(location)) {
+				Boolean imported = MyApplication.getMapTileManager(MapActivity.this).isTileImportedCached(location);
+				if (imported != null && !imported) {
 					MyApplication.getAnnouncementManager(MapActivity.this).onUndownloadedAreaTouched(location);
 				}
 			}

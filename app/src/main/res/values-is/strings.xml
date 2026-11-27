@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Kanna. Haltu fingrinum niðri og hreyfðu hann til að lesa kortið.</string>
     <string name="hint_double_tap_options">Lyftu fingrinum og tvísmelltu fyrir valkosti.</string>
     <string name="whats_new_title">Hvað er nýtt</string>
-    <string name="whats_new_message">Ný kortagögn: kortin hafa verið endurbyggð úr nýrri gögnum. Þegar kortið af staðnum þar sem þú ert er úrelt birtist hnappurinn Uppfæra kort á kortaskjánum. Þínir eigin punktar, eftirlæti og endurnefndir staðir haldast.\n\nHljóðhermun: fjölbreyttari hljóð, þar á meðal flugvélar nálægt flugvöllum.</string>
+    <string name="whats_new_message">Staðir úr öðrum forritum: deildu stað eða kortatengli úr Google Maps, OpenStreetMap eða öðru forriti með Navia og sýndu hann á kortinu eða vistaðu hann sem punkt.\n\nBæta við punkti: nú geturðu slegið inn hnit í stað þess að nota GPS.</string>
+    <string name="shared_place_title">Staður úr öðru forriti</string>
+    <string name="shared_place_show">Sýna á korti</string>
+    <string name="shared_place_save">Vista sem punkt</string>
+    <string name="shared_place_default_name">Deilt staðsetning</string>
+    <string name="shared_place_not_found">Enginn staður fannst. Deildu tengli eða texta með hnitum, til dæmis geo:-tengli eða Google Maps tengli.</string>
+    <string name="shared_place_resolving">Leita að staðnum…</string>
+    <string name="shared_place_resolve_failed">Ekki tókst að lesa staðinn úr þessum tengli. Athugaðu netsambandið eða deildu hnitunum í staðinn.</string>
+    <string name="enter_coordinates_instead">Slá inn hnit í stað GPS</string>
+    <string name="use_gps_instead">Nota GPS-staðsetningu</string>
+    <string name="hint_latitude">Breiddargráða</string>
+    <string name="hint_longitude">Lengdargráða</string>
+    <string name="error_invalid_latitude">Breiddargráða verður að vera tala á milli -90 og 90.</string>
+    <string name="error_invalid_longitude">Lengdargráða verður að vera tala á milli -180 og 180.</string>
 </resources>

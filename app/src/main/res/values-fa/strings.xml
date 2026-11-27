@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">کاوش. انگشت را روی نقشه نگه دارید و حرکت دهید تا خوانده شود.</string>
     <string name="hint_double_tap_options">برای گزینه‌ها، انگشت را بردارید و دو بار ضربه بزنید.</string>
     <string name="whats_new_title">تازه‌ها</string>
-    <string name="whats_new_message">دادهٔ جدید نقشه: نقشه‌ها از داده‌های جدیدتر دوباره ساخته شده‌اند. وقتی نقشهٔ جایی که هستید قدیمی باشد، دکمهٔ به‌روزرسانی نقشه در صفحهٔ نقشه نمایش داده می‌شود. نقطه‌های خودتان، علاقه‌مندی‌ها و مکان‌هایی که نامشان را عوض کرده‌اید حفظ می‌شوند.\n\nشبیه‌سازی صدا: صداهای متنوع‌تر، از جمله هواپیما در نزدیکی فرودگاه‌ها.</string>
+    <string name="whats_new_message">مکان‌ها از برنامه‌های دیگر: مکان یا پیوند نقشه را از Google Maps، OpenStreetMap یا برنامهٔ دیگری با Navia به اشتراک بگذارید، سپس آن را روی نقشه نشان دهید یا به‌عنوان نقطه ذخیره کنید.\n\nافزودن نقطه: اکنون می‌توانید به‌جای GPS مختصات را تایپ کنید.</string>
+    <string name="shared_place_title">مکان از برنامهٔ دیگر</string>
+    <string name="shared_place_show">نمایش روی نقشه</string>
+    <string name="shared_place_save">ذخیره به‌عنوان نقطه</string>
+    <string name="shared_place_default_name">مکان اشتراکی</string>
+    <string name="shared_place_not_found">مکانی پیدا نشد. پیوند یا متنی با مختصات به اشتراک بگذارید، مانند پیوند geo: یا پیوند Google Maps.</string>
+    <string name="shared_place_resolving">در حال یافتن مکان…</string>
+    <string name="shared_place_resolve_failed">مکان از این پیوند خوانده نشد. اتصال اینترنت را بررسی کنید یا به‌جای آن مختصات را به اشتراک بگذارید.</string>
+    <string name="enter_coordinates_instead">وارد کردن مختصات به‌جای GPS</string>
+    <string name="use_gps_instead">استفاده از موقعیت GPS</string>
+    <string name="hint_latitude">عرض جغرافیایی</string>
+    <string name="hint_longitude">طول جغرافیایی</string>
+    <string name="error_invalid_latitude">عرض جغرافیایی باید عددی بین -90 و 90 باشد.</string>
+    <string name="error_invalid_longitude">طول جغرافیایی باید عددی بین -180 و 180 باشد.</string>
 </resources>

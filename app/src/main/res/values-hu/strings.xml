@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Felfedezés. Tartsa és mozgassa az ujját a térkép olvasásához.</string>
     <string name="hint_double_tap_options">Emelje fel az ujját, és koppintson duplán a lehetőségekért.</string>
     <string name="whats_new_title">Újdonságok</string>
-    <string name="whats_new_message">Új térképadatok: a térképek újabb adatokból készültek el újra. Ha a tartózkodási helyed térképe elavult, a térképképernyőn megjelenik a(z) Térkép frissítése gomb. A saját pontjaid, kedvenceid és átnevezett helyeid megmaradnak.\n\nHangszimuláció: változatosabb hangok, köztük repülőgépek a repülőterek közelében.</string>
+    <string name="whats_new_message">Helyek más alkalmazásokból: ossza meg a Naviával a Google Mapsből, az OpenStreetMapből vagy más alkalmazásból egy helyet vagy térképhivatkozást, majd jelenítse meg a térképen, vagy mentse pontként.\n\nPont hozzáadása: mostantól a GPS helyett megadhatja a koordinátákat.</string>
+    <string name="shared_place_title">Hely egy másik alkalmazásból</string>
+    <string name="shared_place_show">Megjelenítés a térképen</string>
+    <string name="shared_place_save">Mentés pontként</string>
+    <string name="shared_place_default_name">Megosztott hely</string>
+    <string name="shared_place_not_found">Nem található hely. Osszon meg koordinátákat tartalmazó hivatkozást vagy szöveget, például geo: hivatkozást vagy Google Maps-hivatkozást.</string>
+    <string name="shared_place_resolving">Hely keresése…</string>
+    <string name="shared_place_resolve_failed">A hely nem olvasható ki ebből a hivatkozásból. Ellenőrizze az internetkapcsolatot, vagy osszon meg inkább koordinátákat.</string>
+    <string name="enter_coordinates_instead">Koordináták megadása GPS helyett</string>
+    <string name="use_gps_instead">GPS-helyzet használata</string>
+    <string name="hint_latitude">Szélesség</string>
+    <string name="hint_longitude">Hosszúság</string>
+    <string name="error_invalid_latitude">A szélességnek -90 és 90 közötti számnak kell lennie.</string>
+    <string name="error_invalid_longitude">A hosszúságnak -180 és 180 közötti számnak kell lennie.</string>
 </resources>

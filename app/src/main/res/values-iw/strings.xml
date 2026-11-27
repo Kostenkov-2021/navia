@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">חקירה. החזיקו והזיזו את האצבע כדי לקרוא את המפה.</string>
     <string name="hint_double_tap_options">הרימו את האצבע והקישו פעמיים לאפשרויות.</string>
     <string name="whats_new_title">מה חדש</string>
-    <string name="whats_new_message">נתוני מפה חדשים: המפות נבנו מחדש מנתונים עדכניים יותר. כשהמפה של המקום שבו אתם נמצאים אינה עדכנית, הלחצן עדכון המפה מופיע במסך המפה. הנקודות שלכם, המועדפים והמקומות ששיניתם את שמם נשמרים.\n\nהדמיית צליל: צלילים מגוונים יותר, כולל מטוסים ליד שדות תעופה.</string>
+    <string name="whats_new_message">מקומות מאפליקציות אחרות: שתפו עם Navia מקום או קישור למפה מ-Google Maps, OpenStreetMap או אפליקציה אחרת, ואז הציגו אותו במפה או שמרו אותו כנקודה.\n\nהוספת נקודה: עכשיו אפשר להקליד קואורדינטות במקום להשתמש ב-GPS.</string>
+    <string name="shared_place_title">מקום מאפליקציה אחרת</string>
+    <string name="shared_place_show">הצג במפה</string>
+    <string name="shared_place_save">שמור כנקודה</string>
+    <string name="shared_place_default_name">מקום משותף</string>
+    <string name="shared_place_not_found">לא נמצא מקום. שתפו קישור או טקסט עם קואורדינטות, למשל קישור geo: או קישור Google Maps.</string>
+    <string name="shared_place_resolving">מחפש את המקום…</string>
+    <string name="shared_place_resolve_failed">לא ניתן לקרוא את המקום מהקישור הזה. בדקו את חיבור האינטרנט, או שתפו את הקואורדינטות במקום.</string>
+    <string name="enter_coordinates_instead">הזנת קואורדינטות במקום GPS</string>
+    <string name="use_gps_instead">שימוש במיקום GPS</string>
+    <string name="hint_latitude">קו רוחב</string>
+    <string name="hint_longitude">קו אורך</string>
+    <string name="error_invalid_latitude">קו הרוחב חייב להיות מספר בין -90 ל-90.</string>
+    <string name="error_invalid_longitude">קו האורך חייב להיות מספר בין -180 ל-180.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Eksploruj. Przytrzymaj i przesuwaj palec, aby czytać mapę.</string>
     <string name="hint_double_tap_options">Unieś palec i stuknij dwukrotnie, aby zobaczyć opcje.</string>
     <string name="whats_new_title">Co nowego</string>
-    <string name="whats_new_message">Nowe dane map: mapy zostały zbudowane od nowa z nowszych danych. Gdy mapa miejsca, w którym jesteś, jest nieaktualna, na ekranie mapy pojawia się przycisk Zaktualizuj mapę. Twoje własne punkty, ulubione i miejsca o zmienionych nazwach zostają zachowane.\n\nSymulacja dźwięku: bardziej różnorodne dźwięki, w tym samoloty w pobliżu lotnisk.</string>
+    <string name="whats_new_message">Miejsca z innych aplikacji: udostępnij Navii miejsce lub link do mapy z Google Maps, OpenStreetMap albo innej aplikacji, a następnie pokaż je na mapie lub zapisz jako punkt.\n\nDodawanie punktu: możesz teraz wpisać współrzędne zamiast używać GPS.</string>
+    <string name="shared_place_title">Miejsce z innej aplikacji</string>
+    <string name="shared_place_show">Pokaż na mapie</string>
+    <string name="shared_place_save">Zapisz jako punkt</string>
+    <string name="shared_place_default_name">Udostępnione miejsce</string>
+    <string name="shared_place_not_found">Nie znaleziono miejsca. Udostępnij link lub tekst ze współrzędnymi, na przykład link geo: albo link Google Maps.</string>
+    <string name="shared_place_resolving">Szukam miejsca…</string>
+    <string name="shared_place_resolve_failed">Nie udało się odczytać miejsca z tego linku. Sprawdź połączenie z internetem lub udostępnij współrzędne.</string>
+    <string name="enter_coordinates_instead">Wpisz współrzędne zamiast GPS</string>
+    <string name="use_gps_instead">Użyj lokalizacji GPS</string>
+    <string name="hint_latitude">Szerokość geograficzna</string>
+    <string name="hint_longitude">Długość geograficzna</string>
+    <string name="error_invalid_latitude">Szerokość geograficzna musi być liczbą od -90 do 90.</string>
+    <string name="error_invalid_longitude">Długość geograficzna musi być liczbą od -180 do 180.</string>
 </resources>

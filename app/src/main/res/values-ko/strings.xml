@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">탐색. 손가락을 댄 채 움직이면 지도를 읽어 줍니다.</string>
     <string name="hint_double_tap_options">손가락을 떼고 두 번 탭하면 옵션이 열립니다.</string>
     <string name="whats_new_title">새로운 기능</string>
-    <string name="whats_new_message">새 지도 데이터: 더 새로운 데이터로 지도를 다시 만들었습니다. 현재 위치의 지도가 오래되면 지도 화면에 지도 업데이트 버튼이 나타납니다. 직접 추가한 지점, 즐겨찾기, 이름을 바꾼 장소는 그대로 유지됩니다.\n\n소리 시뮬레이션: 공항 근처의 항공기를 포함해 소리가 더 다양해졌습니다.</string>
+    <string name="whats_new_message">다른 앱의 장소: Google 지도, OpenStreetMap 등 다른 앱의 장소나 지도 링크를 Navia로 공유한 뒤 지도에 표시하거나 지점으로 저장하세요.\n\n지점 추가: 이제 GPS 대신 좌표를 직접 입력할 수 있습니다.</string>
+    <string name="shared_place_title">다른 앱에서 온 장소</string>
+    <string name="shared_place_show">지도에 표시</string>
+    <string name="shared_place_save">지점으로 저장</string>
+    <string name="shared_place_default_name">공유된 장소</string>
+    <string name="shared_place_not_found">장소를 찾을 수 없습니다. 좌표가 포함된 링크나 텍스트(예: geo: 링크 또는 Google 지도 링크)를 공유하세요.</string>
+    <string name="shared_place_resolving">장소를 찾는 중…</string>
+    <string name="shared_place_resolve_failed">이 링크에서 장소를 읽을 수 없습니다. 인터넷 연결을 확인하거나 좌표를 대신 공유하세요.</string>
+    <string name="enter_coordinates_instead">GPS 대신 좌표 입력</string>
+    <string name="use_gps_instead">GPS 위치 사용</string>
+    <string name="hint_latitude">위도</string>
+    <string name="hint_longitude">경도</string>
+    <string name="error_invalid_latitude">위도는 -90에서 90 사이의 숫자여야 합니다.</string>
+    <string name="error_invalid_longitude">경도는 -180에서 180 사이의 숫자여야 합니다.</string>
 </resources>

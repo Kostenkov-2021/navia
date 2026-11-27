@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Utforska. Håll och dra fingret för att läsa kartan.</string>
     <string name="hint_double_tap_options">Lyft och dubbeltryck för alternativ.</string>
     <string name="whats_new_title">Nyheter</string>
-    <string name="whats_new_message">Nya kartdata: kartorna har byggts om från nyare data. När kartan över platsen där du är är föråldrad visas knappen Uppdatera kartan på kartskärmen. Dina egna punkter, favoriter och omdöpta platser behålls.\n\nLjudsimulering: mer varierade ljud, bland annat flygplan nära flygplatser.</string>
+    <string name="whats_new_message">Platser från andra appar: dela en plats eller kartlänk från Google Maps, OpenStreetMap eller en annan app med Navia och visa den på kartan eller spara den som en punkt.\n\nLägg till punkt: du kan nu skriva in koordinaterna i stället för att använda GPS.</string>
+    <string name="shared_place_title">Plats från en annan app</string>
+    <string name="shared_place_show">Visa på kartan</string>
+    <string name="shared_place_save">Spara som punkt</string>
+    <string name="shared_place_default_name">Delad plats</string>
+    <string name="shared_place_not_found">Ingen plats hittades. Dela en länk eller text med koordinater, till exempel en geo:-länk eller en Google Maps-länk.</string>
+    <string name="shared_place_resolving">Söker platsen…</string>
+    <string name="shared_place_resolve_failed">Kunde inte läsa platsen från länken. Kontrollera internetanslutningen eller dela koordinaterna i stället.</string>
+    <string name="enter_coordinates_instead">Ange koordinater i stället för GPS</string>
+    <string name="use_gps_instead">Använd GPS-position</string>
+    <string name="hint_latitude">Latitud</string>
+    <string name="hint_longitude">Longitud</string>
+    <string name="error_invalid_latitude">Latituden måste vara ett tal mellan -90 och 90.</string>
+    <string name="error_invalid_longitude">Longituden måste vara ett tal mellan -180 och 180.</string>
 </resources>

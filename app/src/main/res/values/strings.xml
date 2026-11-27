@@ -55,7 +55,7 @@
     <string name="content_description_explore_map">Explore</string>
     <!-- Shown once to users who update to the version that added these features -->
     <string name="whats_new_title">What\'s new</string>
-    <string name="whats_new_message">New map data: the maps have been rebuilt from newer data. When the map where you are is out of date, the Update map button appears on the map screen. Your own points, favorites and renamed places are kept.\n\nSound simulation: more varied sounds, including aircraft near airports.</string>
+    <string name="whats_new_message">Places from other apps: share a place or map link from Google Maps, OpenStreetMap or another app with Navia, then show it on the map or save it as a point.\n\nAdd point: you can now type the coordinates instead of using GPS.</string>
     <!-- TalkBack label of the map until the user has read 20 points by touch -->
     <string name="content_description_explore_map_hint">Explore. Hold and move your finger to read the map.</string>
     <!-- Appended to each point read by touch until the point menu was opened 3 times -->
@@ -230,9 +230,22 @@
     <string name="add_point_dialog_title">Add new point</string>
     <string name="action_save_node">Save node</string>
     <string name="action_reset_location">Reset location</string>
+    <string name="enter_coordinates_instead">Enter coordinates instead of GPS</string>
+    <string name="use_gps_instead">Use GPS location</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="error_invalid_latitude">Latitude must be a number between -90 and 90.</string>
+    <string name="error_invalid_longitude">Longitude must be a number between -180 and 180.</string>
     <string name="toast_enter_name_required">Please enter a name.</string>
     <string name="toast_waiting_for_location">Still waiting for a location — please try again in a moment.</string>
     <string name="toast_point_added">Point added.</string>
+    <string name="shared_place_title">Place from another app</string>
+    <string name="shared_place_show">Show on map</string>
+    <string name="shared_place_save">Save as point</string>
+    <string name="shared_place_default_name">Shared place</string>
+    <string name="shared_place_resolving">Looking up the place…</string>
+    <string name="shared_place_resolve_failed">Could not read the place from this link. Check your internet connection, or share the coordinates instead.</string>
+    <string name="shared_place_not_found">No place found. Share a link or text with coordinates, for example a geo: link, or a Google Maps or OpenStreetMap link.</string>
     <string name="status_getting_location">Getting location…</string>
     <string name="status_getting_location_with_accuracy">Getting location… best accuracy: %1$dm.</string>
 

@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Preskúmať. Podržte a posúvajte prst na čítanie mapy.</string>
     <string name="hint_double_tap_options">Zdvihnite prst a dvakrát ťuknite pre možnosti.</string>
     <string name="whats_new_title">Čo je nové</string>
-    <string name="whats_new_message">Nové mapové údaje: mapy boli znovu vytvorené z novších údajov. Keď je mapa miesta, kde sa nachádzate, zastaraná, na obrazovke mapy sa zobrazí tlačidlo Aktualizovať mapu. Vaše vlastné body, obľúbené a premenované miesta zostanú zachované.\n\nSimulácia zvuku: rozmanitejšie zvuky vrátane lietadiel v blízkosti letísk.</string>
+    <string name="whats_new_message">Miesta z iných aplikácií: zdieľajte s Navia miesto alebo odkaz na mapu z Google Maps, OpenStreetMap či inej aplikácie a zobrazte ho na mape alebo uložte ako bod.\n\nPridanie bodu: súradnice teraz môžete zadať namiesto použitia GPS.</string>
+    <string name="shared_place_title">Miesto z inej aplikácie</string>
+    <string name="shared_place_show">Zobraziť na mape</string>
+    <string name="shared_place_save">Uložiť ako bod</string>
+    <string name="shared_place_default_name">Zdieľané miesto</string>
+    <string name="shared_place_not_found">Nenašlo sa žiadne miesto. Zdieľajte odkaz alebo text so súradnicami, napríklad odkaz geo: alebo odkaz na Google Maps.</string>
+    <string name="shared_place_resolving">Hľadám miesto…</string>
+    <string name="shared_place_resolve_failed">Z tohto odkazu sa nepodarilo prečítať miesto. Skontrolujte internetové pripojenie alebo zdieľajte súradnice.</string>
+    <string name="enter_coordinates_instead">Zadať súradnice namiesto GPS</string>
+    <string name="use_gps_instead">Použiť polohu z GPS</string>
+    <string name="hint_latitude">Zemepisná šírka</string>
+    <string name="hint_longitude">Zemepisná dĺžka</string>
+    <string name="error_invalid_latitude">Zemepisná šírka musí byť číslo od -90 do 90.</string>
+    <string name="error_invalid_longitude">Zemepisná dĺžka musí byť číslo od -180 do 180.</string>
 </resources>

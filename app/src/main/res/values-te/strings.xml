@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">అన్వేషించండి. మ్యాప్ చదవడానికి వేలిని నొక్కి పట్టి కదిలించండి.</string>
     <string name="hint_double_tap_options">ఎంపికల కోసం వేలిని ఎత్తి రెండుసార్లు నొక్కండి.</string>
     <string name="whats_new_title">కొత్తవి</string>
-    <string name="whats_new_message">కొత్త మ్యాప్ డేటా: కొత్త డేటాతో మ్యాప్‌లను మళ్లీ రూపొందించాము. మీరు ఉన్న చోటి మ్యాప్ పాతదైనప్పుడు, మ్యాప్ స్క్రీన్‌పై మ్యాప్‌ను అప్‌డేట్ చేయండి బటన్ కనిపిస్తుంది. మీ స్వంత పాయింట్లు, ఇష్టమైనవి, పేరు మార్చిన స్థలాలు అలాగే ఉంటాయి.\n\nశబ్ద సిమ్యులేషన్: విమానాశ్రయాల దగ్గరి విమానాలతో సహా మరింత వైవిధ్యమైన శబ్దాలు.</string>
+    <string name="whats_new_message">ఇతర యాప్‌ల నుండి స్థలాలు: Google Maps, OpenStreetMap లేదా మరో యాప్ నుండి స్థలం లేదా మ్యాప్ లింక్‌ను Navia కు షేర్ చేసి, మ్యాప్‌లో చూపించండి లేదా పాయింట్‌గా సేవ్ చేయండి.\n\nపాయింట్ జోడించండి: ఇప్పుడు GPS బదులు కోఆర్డినేట్లను టైప్ చేయవచ్చు.</string>
+    <string name="shared_place_title">మరో యాప్ నుండి స్థలం</string>
+    <string name="shared_place_show">మ్యాప్‌లో చూపించు</string>
+    <string name="shared_place_save">పాయింట్‌గా సేవ్ చేయి</string>
+    <string name="shared_place_default_name">షేర్ చేసిన స్థలం</string>
+    <string name="shared_place_not_found">స్థలం కనుగొనబడలేదు. కోఆర్డినేట్లతో లింక్ లేదా టెక్స్ట్ షేర్ చేయండి, ఉదా. geo: లింక్ లేదా Google Maps లింక్.</string>
+    <string name="shared_place_resolving">స్థలాన్ని వెతుకుతోంది…</string>
+    <string name="shared_place_resolve_failed">ఈ లింక్ నుండి స్థలాన్ని చదవలేకపోయాం. ఇంటర్నెట్ కనెక్షన్ తనిఖీ చేయండి, లేదా బదులుగా కోఆర్డినేట్లను షేర్ చేయండి.</string>
+    <string name="enter_coordinates_instead">GPS బదులు కోఆర్డినేట్లు నమోదు చేయండి</string>
+    <string name="use_gps_instead">GPS స్థానాన్ని ఉపయోగించండి</string>
+    <string name="hint_latitude">అక్షాంశం</string>
+    <string name="hint_longitude">రేఖాంశం</string>
+    <string name="error_invalid_latitude">అక్షాంశం -90 నుండి 90 మధ్య సంఖ్య అయి ఉండాలి.</string>
+    <string name="error_invalid_longitude">రేఖాంశం -180 నుండి 180 మధ్య సంఖ్య అయి ఉండాలి.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Jelajahi. Tahan dan geser jari untuk membaca peta.</string>
     <string name="hint_double_tap_options">Angkat jari dan ketuk dua kali untuk opsi.</string>
     <string name="whats_new_title">Yang baru</string>
-    <string name="whats_new_message">Data peta baru: peta telah dibangun ulang dari data yang lebih baru. Saat peta di lokasi Anda sudah usang, tombol Perbarui peta muncul di layar peta. Titik Anda sendiri, favorit, dan tempat yang telah diganti namanya tetap tersimpan.\n\nSimulasi suara: suara lebih beragam, termasuk pesawat di dekat bandara.</string>
+    <string name="whats_new_message">Tempat dari aplikasi lain: bagikan tempat atau tautan peta dari Google Maps, OpenStreetMap, atau aplikasi lain ke Navia, lalu tampilkan di peta atau simpan sebagai titik.\n\nTambah titik: kini Anda bisa mengetik koordinat, tanpa memakai GPS.</string>
+    <string name="shared_place_title">Tempat dari aplikasi lain</string>
+    <string name="shared_place_show">Tampilkan di peta</string>
+    <string name="shared_place_save">Simpan sebagai titik</string>
+    <string name="shared_place_default_name">Tempat yang dibagikan</string>
+    <string name="shared_place_not_found">Tempat tidak ditemukan. Bagikan tautan atau teks berisi koordinat, misalnya tautan geo: atau tautan Google Maps.</string>
+    <string name="shared_place_resolving">Mencari tempat…</string>
+    <string name="shared_place_resolve_failed">Tidak dapat membaca tempat dari tautan ini. Periksa koneksi internet Anda, atau bagikan koordinatnya.</string>
+    <string name="enter_coordinates_instead">Masukkan koordinat, bukan GPS</string>
+    <string name="use_gps_instead">Gunakan lokasi GPS</string>
+    <string name="hint_latitude">Lintang</string>
+    <string name="hint_longitude">Bujur</string>
+    <string name="error_invalid_latitude">Lintang harus berupa angka antara -90 dan 90.</string>
+    <string name="error_invalid_longitude">Bujur harus berupa angka antara -180 dan 180.</string>
 </resources>

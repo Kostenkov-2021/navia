@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">探索。指を置いたまま動かすと地図を読み上げます。</string>
     <string name="hint_double_tap_options">指を離してダブルタップでオプション。</string>
     <string name="whats_new_title">新機能</string>
-    <string name="whats_new_message">新しい地図データ：地図を新しいデータで作り直しました。現在地の地図が古い場合は、地図画面に 地図を更新 ボタンが表示されます。自分で追加した地点、お気に入り、名前を変更した場所はそのまま残ります。\n\n音のシミュレーション：空港近くの航空機など、より多彩な音になりました。</string>
+    <string name="whats_new_message">他のアプリの場所: Google マップ、OpenStreetMap などのアプリから場所や地図のリンクを Navia に共有し、地図に表示するかポイントとして保存できます。\n\nポイントの追加: GPS の代わりに座標を入力できるようになりました。</string>
+    <string name="shared_place_title">他のアプリからの場所</string>
+    <string name="shared_place_show">地図に表示</string>
+    <string name="shared_place_save">ポイントとして保存</string>
+    <string name="shared_place_default_name">共有された場所</string>
+    <string name="shared_place_not_found">場所が見つかりません。座標を含むリンクまたはテキスト(geo: リンクや Google マップのリンクなど)を共有してください。</string>
+    <string name="shared_place_resolving">場所を調べています…</string>
+    <string name="shared_place_resolve_failed">このリンクから場所を読み取れませんでした。インターネット接続を確認するか、代わりに座標を共有してください。</string>
+    <string name="enter_coordinates_instead">GPS の代わりに座標を入力</string>
+    <string name="use_gps_instead">GPS の位置を使う</string>
+    <string name="hint_latitude">緯度</string>
+    <string name="hint_longitude">経度</string>
+    <string name="error_invalid_latitude">緯度は -90 から 90 の数値にしてください。</string>
+    <string name="error_invalid_longitude">経度は -180 から 180 の数値にしてください。</string>
 </resources>

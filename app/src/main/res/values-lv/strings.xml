@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Izpētīt. Turiet un kustiniet pirkstu, lai lasītu karti.</string>
     <string name="hint_double_tap_options">Paceliet pirkstu un divreiz pieskarieties, lai skatītu opcijas.</string>
     <string name="whats_new_title">Jaunumi</string>
-    <string name="whats_new_message">Jauni kartes dati: kartes ir izveidotas no jauna, izmantojot jaunākus datus. Kad jūsu atrašanās vietas karte ir novecojusi, kartes ekrānā parādās poga Atjaunināt karti. Jūsu pašu punkti, izlase un pārdēvētās vietas tiek saglabātas.\n\nSkaņas simulācija: daudzveidīgākas skaņas, tostarp lidmašīnas lidostu tuvumā.</string>
+    <string name="whats_new_message">Vietas no citām lietotnēm: kopīgojiet ar Navia vietu vai kartes saiti no Google Maps, OpenStreetMap vai citas lietotnes, pēc tam parādiet to kartē vai saglabājiet kā punktu.\n\nPunkta pievienošana: tagad varat ievadīt koordinātas GPS vietā.</string>
+    <string name="shared_place_title">Vieta no citas lietotnes</string>
+    <string name="shared_place_show">Rādīt kartē</string>
+    <string name="shared_place_save">Saglabāt kā punktu</string>
+    <string name="shared_place_default_name">Kopīgota vieta</string>
+    <string name="shared_place_not_found">Vieta nav atrasta. Kopīgojiet saiti vai tekstu ar koordinātām, piemēram, geo: saiti vai Google Maps saiti.</string>
+    <string name="shared_place_resolving">Meklē vietu…</string>
+    <string name="shared_place_resolve_failed">Neizdevās nolasīt vietu no šīs saites. Pārbaudiet interneta savienojumu vai kopīgojiet koordinātas.</string>
+    <string name="enter_coordinates_instead">Ievadīt koordinātas GPS vietā</string>
+    <string name="use_gps_instead">Izmantot GPS atrašanās vietu</string>
+    <string name="hint_latitude">Platums</string>
+    <string name="hint_longitude">Garums</string>
+    <string name="error_invalid_latitude">Platumam jābūt skaitlim no -90 līdz 90.</string>
+    <string name="error_invalid_longitude">Garumam jābūt skaitlim no -180 līdz 180.</string>
 </resources>

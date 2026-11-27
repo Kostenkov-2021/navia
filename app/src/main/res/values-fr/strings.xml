@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Explorer. Maintenez et déplacez le doigt pour lire la carte.</string>
     <string name="hint_double_tap_options">Levez le doigt et touchez deux fois pour les options.</string>
     <string name="whats_new_title">Nouveautés</string>
-    <string name="whats_new_message">Nouvelles données cartographiques : les cartes ont été reconstruites à partir de données plus récentes. Lorsque la carte de l’endroit où vous êtes est obsolète, le bouton Mettre à jour la carte apparaît sur l’écran de la carte. Vos points, favoris et lieux renommés sont conservés.\n\nSimulation du son : des sons plus variés, dont les avions près des aéroports.</string>
+    <string name="whats_new_message">Lieux d\'autres applications : partagez avec Navia un lieu ou un lien de carte depuis Google Maps, OpenStreetMap ou une autre application, puis affichez-le sur la carte ou enregistrez-le comme point.\n\nAjouter un point : vous pouvez désormais saisir les coordonnées au lieu d\'utiliser le GPS.</string>
+    <string name="shared_place_title">Lieu d\'une autre application</string>
+    <string name="shared_place_show">Afficher sur la carte</string>
+    <string name="shared_place_save">Enregistrer comme point</string>
+    <string name="shared_place_default_name">Lieu partagé</string>
+    <string name="shared_place_not_found">Aucun lieu trouvé. Partagez un lien ou un texte avec des coordonnées, par exemple un lien geo: ou Google Maps.</string>
+    <string name="shared_place_resolving">Recherche du lieu…</string>
+    <string name="shared_place_resolve_failed">Impossible de lire le lieu depuis ce lien. Vérifiez votre connexion internet ou partagez plutôt les coordonnées.</string>
+    <string name="enter_coordinates_instead">Saisir les coordonnées au lieu du GPS</string>
+    <string name="use_gps_instead">Utiliser la position GPS</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="error_invalid_latitude">La latitude doit être un nombre entre -90 et 90.</string>
+    <string name="error_invalid_longitude">La longitude doit être un nombre entre -180 et 180.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Tuklasin. Idiin at igalaw ang daliri para basahin ang mapa.</string>
     <string name="hint_double_tap_options">Iangat at i-double tap para sa mga opsyon.</string>
     <string name="whats_new_title">Ano\'ng bago</string>
-    <string name="whats_new_message">Bagong datos ng mapa: muling binuo ang mga mapa mula sa mas bagong datos. Kapag luma na ang mapa ng kinaroroonan mo, lalabas ang button na I-update ang mapa sa screen ng mapa. Mananatili ang sarili mong mga punto, mga paborito, at mga lugar na pinalitan mo ng pangalan.\n\nSimulasyon ng tunog: mas iba-ibang tunog, kasama ang mga eroplano malapit sa mga paliparan.</string>
+    <string name="whats_new_message">Mga lugar mula sa ibang app: ibahagi sa Navia ang isang lugar o map link mula sa Google Maps, OpenStreetMap o ibang app, at ipakita ito sa mapa o i-save bilang punto.\n\nMagdagdag ng punto: maaari mo nang i-type ang mga coordinate sa halip na gamitin ang GPS.</string>
+    <string name="shared_place_title">Lugar mula sa ibang app</string>
+    <string name="shared_place_show">Ipakita sa mapa</string>
+    <string name="shared_place_save">I-save bilang punto</string>
+    <string name="shared_place_default_name">Ibinahaging lugar</string>
+    <string name="shared_place_not_found">Walang nakitang lugar. Magbahagi ng link o teksto na may mga coordinate, tulad ng geo: link o Google Maps link.</string>
+    <string name="shared_place_resolving">Hinahanap ang lugar…</string>
+    <string name="shared_place_resolve_failed">Hindi mabasa ang lugar mula sa link na ito. Suriin ang iyong koneksyon sa internet, o ibahagi na lang ang mga coordinate.</string>
+    <string name="enter_coordinates_instead">Maglagay ng coordinates sa halip na GPS</string>
+    <string name="use_gps_instead">Gamitin ang lokasyon ng GPS</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="error_invalid_latitude">Ang latitude ay dapat na numero sa pagitan ng -90 at 90.</string>
+    <string name="error_invalid_longitude">Ang longitude ay dapat na numero sa pagitan ng -180 at 180.</string>
 </resources>

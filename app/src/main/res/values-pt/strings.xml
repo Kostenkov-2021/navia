@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Explorar. Mantenha e mova o dedo para ler o mapa.</string>
     <string name="hint_double_tap_options">Levante o dedo e toque duas vezes para ver opções.</string>
     <string name="whats_new_title">Novidades</string>
-    <string name="whats_new_message">Novos dados de mapa: os mapas foram reconstruídos com dados mais recentes. Quando o mapa do local onde você está estiver desatualizado, o botão Atualizar mapa aparece na tela do mapa. Seus pontos, favoritos e lugares renomeados são mantidos.\n\nSimulação do som: sons mais variados, incluindo aviões perto de aeroportos.</string>
+    <string name="whats_new_message">Locais de outras apps: partilhe com a Navia um local ou uma ligação de mapa do Google Maps, OpenStreetMap ou outra app e mostre-o no mapa ou guarde-o como ponto.\n\nAdicionar ponto: agora pode escrever as coordenadas em vez de usar o GPS.</string>
+    <string name="shared_place_title">Local de outra app</string>
+    <string name="shared_place_show">Mostrar no mapa</string>
+    <string name="shared_place_save">Guardar como ponto</string>
+    <string name="shared_place_default_name">Local partilhado</string>
+    <string name="shared_place_not_found">Nenhum local encontrado. Partilhe uma ligação ou texto com coordenadas, por exemplo uma ligação geo: ou do Google Maps.</string>
+    <string name="shared_place_resolving">A procurar o local…</string>
+    <string name="shared_place_resolve_failed">Não foi possível ler o local a partir desta ligação. Verifique a ligação à internet ou partilhe as coordenadas.</string>
+    <string name="enter_coordinates_instead">Introduzir coordenadas em vez do GPS</string>
+    <string name="use_gps_instead">Usar a localização GPS</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="error_invalid_latitude">A latitude tem de ser um número entre -90 e 90.</string>
+    <string name="error_invalid_longitude">A longitude tem de ser um número entre -180 e 180.</string>
 </resources>

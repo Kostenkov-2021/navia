@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">શોધખોળ કરો. નકશો વાંચવા આંગળી દબાવી રાખી ખસેડો.</string>
     <string name="hint_double_tap_options">વિકલ્પો માટે આંગળી ઉઠાવી બે વાર ટૅપ કરો.</string>
     <string name="whats_new_title">નવું શું છે</string>
-    <string name="whats_new_message">નવો નકશા ડેટા: નકશા નવા ડેટામાંથી ફરી બનાવવામાં આવ્યા છે. તમે જ્યાં છો ત્યાંનો નકશો જૂનો હોય ત્યારે નકશાની સ્ક્રીન પર નકશો અપડેટ કરો બટન દેખાય છે. તમારા પોતાના બિંદુઓ, મનપસંદ અને નામ બદલેલાં સ્થળો જળવાઈ રહે છે.\n\nઅવાજ સિમ્યુલેશન: વધુ વૈવિધ્યસભર અવાજો, જેમાં વિમાનમથકો નજીકનાં વિમાનો પણ છે.</string>
+    <string name="whats_new_message">અન્ય એપ્લિકેશનોમાંથી સ્થળો: Google Maps, OpenStreetMap કે અન્ય એપ્લિકેશનમાંથી સ્થળ અથવા નકશા લિંક Navia સાથે શેર કરો, પછી તેને નકશા પર બતાવો અથવા પોઇન્ટ તરીકે સાચવો.\n\nપોઇન્ટ ઉમેરો: હવે તમે GPS ને બદલે કોઓર્ડિનેટ્સ ટાઇપ કરી શકો છો.</string>
+    <string name="shared_place_title">બીજી એપ્લિકેશનમાંથી સ્થળ</string>
+    <string name="shared_place_show">નકશા પર બતાવો</string>
+    <string name="shared_place_save">પોઇન્ટ તરીકે સાચવો</string>
+    <string name="shared_place_default_name">શેર કરેલું સ્થળ</string>
+    <string name="shared_place_not_found">કોઈ સ્થળ મળ્યું નથી. કોઓર્ડિનેટ્સ સાથેની લિંક અથવા ટેક્સ્ટ શેર કરો, જેમ કે geo: લિંક અથવા Google Maps લિંક.</string>
+    <string name="shared_place_resolving">સ્થળ શોધી રહ્યા છીએ…</string>
+    <string name="shared_place_resolve_failed">આ લિંકમાંથી સ્થળ વાંચી શકાયું નથી. તમારું ઇન્ટરનેટ કનેક્શન તપાસો, અથવા તેના બદલે કોઓર્ડિનેટ્સ શેર કરો.</string>
+    <string name="enter_coordinates_instead">GPS ને બદલે કોઓર્ડિનેટ્સ દાખલ કરો</string>
+    <string name="use_gps_instead">GPS સ્થાન વાપરો</string>
+    <string name="hint_latitude">અક્ષાંશ</string>
+    <string name="hint_longitude">રેખાંશ</string>
+    <string name="error_invalid_latitude">અક્ષાંશ -90 અને 90 વચ્ચેની સંખ્યા હોવી જોઈએ.</string>
+    <string name="error_invalid_longitude">રેખાંશ -180 અને 180 વચ્ચેની સંખ્યા હોવી જોઈએ.</string>
 </resources>

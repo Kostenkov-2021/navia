@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Дослідити. Утримуйте й ведіть пальцем, щоб читати мапу.</string>
     <string name="hint_double_tap_options">Підніміть палець і торкніться двічі для варіантів.</string>
     <string name="whats_new_title">Що нового</string>
-    <string name="whats_new_message">Нові картографічні дані: карти заново створено з новіших даних. Коли карта місця, де ви перебуваєте, застаріла, на екрані карти з’являється кнопка Оновити карту. Ваші власні точки, вибране та перейменовані місця зберігаються.\n\nМоделювання звуку: різноманітніші звуки, зокрема літаки поблизу аеропортів.</string>
+    <string name="whats_new_message">Місця з інших застосунків: поділіться з Navia місцем або посиланням на мапу з Google Maps, OpenStreetMap чи іншого застосунку, потім покажіть його на мапі або збережіть як точку.\n\nДодавання точки: тепер можна ввести координати замість використання GPS.</string>
+    <string name="shared_place_title">Місце з іншого застосунку</string>
+    <string name="shared_place_show">Показати на мапі</string>
+    <string name="shared_place_save">Зберегти як точку</string>
+    <string name="shared_place_default_name">Спільне місце</string>
+    <string name="shared_place_not_found">Місце не знайдено. Поділіться посиланням або текстом із координатами, наприклад посиланням geo: чи посиланням Google Maps.</string>
+    <string name="shared_place_resolving">Шукаю місце…</string>
+    <string name="shared_place_resolve_failed">Не вдалося прочитати місце з цього посилання. Перевірте підключення до інтернету або поділіться координатами.</string>
+    <string name="enter_coordinates_instead">Ввести координати замість GPS</string>
+    <string name="use_gps_instead">Використати позицію GPS</string>
+    <string name="hint_latitude">Широта</string>
+    <string name="hint_longitude">Довгота</string>
+    <string name="error_invalid_latitude">Широта має бути числом від -90 до 90.</string>
+    <string name="error_invalid_longitude">Довгота має бути числом від -180 до 180.</string>
 </resources>

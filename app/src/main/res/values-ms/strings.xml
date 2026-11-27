@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Terokai. Tahan dan gerakkan jari untuk membaca peta.</string>
     <string name="hint_double_tap_options">Angkat jari dan ketik dua kali untuk pilihan.</string>
     <string name="whats_new_title">Apa yang baharu</string>
-    <string name="whats_new_message">Data peta baharu: peta telah dibina semula daripada data yang lebih baharu. Apabila peta di lokasi anda sudah lapuk, butang Kemas kini peta muncul pada skrin peta. Titik anda sendiri, kegemaran dan tempat yang dinamakan semula dikekalkan.\n\nSimulasi bunyi: bunyi yang lebih pelbagai, termasuk pesawat berhampiran lapangan terbang.</string>
+    <string name="whats_new_message">Tempat daripada apl lain: kongsi tempat atau pautan peta daripada Google Maps, OpenStreetMap atau apl lain dengan Navia, kemudian tunjukkannya pada peta atau simpan sebagai titik.\n\nTambah titik: kini anda boleh menaip koordinat dan bukannya menggunakan GPS.</string>
+    <string name="shared_place_title">Tempat daripada apl lain</string>
+    <string name="shared_place_show">Tunjuk pada peta</string>
+    <string name="shared_place_save">Simpan sebagai titik</string>
+    <string name="shared_place_default_name">Tempat dikongsi</string>
+    <string name="shared_place_not_found">Tiada tempat ditemui. Kongsi pautan atau teks dengan koordinat, contohnya pautan geo: atau pautan Google Maps.</string>
+    <string name="shared_place_resolving">Mencari tempat…</string>
+    <string name="shared_place_resolve_failed">Tidak dapat membaca tempat daripada pautan ini. Semak sambungan internet anda, atau kongsi koordinat sebaliknya.</string>
+    <string name="enter_coordinates_instead">Masukkan koordinat dan bukannya GPS</string>
+    <string name="use_gps_instead">Guna lokasi GPS</string>
+    <string name="hint_latitude">Latitud</string>
+    <string name="hint_longitude">Longitud</string>
+    <string name="error_invalid_latitude">Latitud mestilah nombor antara -90 dan 90.</string>
+    <string name="error_invalid_longitude">Longitud mestilah nombor antara -180 dan 180.</string>
 </resources>

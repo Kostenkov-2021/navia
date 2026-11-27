@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">एक्सप्लोर करें। मैप पढ़ने के लिए उंगली दबाए रखकर घुमाएँ।</string>
     <string name="hint_double_tap_options">विकल्पों के लिए उंगली उठाकर दो बार टैप करें।</string>
     <string name="whats_new_title">नया क्या है</string>
-    <string name="whats_new_message">नया मानचित्र डेटा: मानचित्र नए डेटा से दोबारा बनाए गए हैं। जब आपके स्थान का मानचित्र पुराना होता है, तो मानचित्र स्क्रीन पर मानचित्र अपडेट करें बटन दिखाई देता है। आपके अपने बिंदु, पसंदीदा और बदले गए नाम वाले स्थान बने रहते हैं।\n\nआवाज़ सिमुलेशन: और विविध आवाज़ें, जिनमें हवाई अड्डों के पास के विमान भी शामिल हैं।</string>
+    <string name="whats_new_message">दूसरे ऐप्स से स्थान: Google Maps, OpenStreetMap या किसी अन्य ऐप से कोई स्थान या मानचित्र लिंक Navia के साथ साझा करें, फिर उसे मानचित्र पर दिखाएँ या पॉइंट के रूप में सहेजें।\n\nपॉइंट जोड़ें: अब आप GPS की जगह निर्देशांक टाइप कर सकते हैं।</string>
+    <string name="shared_place_title">दूसरे ऐप से स्थान</string>
+    <string name="shared_place_show">मानचित्र पर दिखाएँ</string>
+    <string name="shared_place_save">पॉइंट के रूप में सहेजें</string>
+    <string name="shared_place_default_name">साझा किया गया स्थान</string>
+    <string name="shared_place_not_found">कोई स्थान नहीं मिला। निर्देशांक वाला लिंक या टेक्स्ट साझा करें, जैसे geo: लिंक या Google Maps लिंक।</string>
+    <string name="shared_place_resolving">स्थान खोजा जा रहा है…</string>
+    <string name="shared_place_resolve_failed">इस लिंक से स्थान नहीं पढ़ा जा सका। अपना इंटरनेट कनेक्शन जाँचें, या इसके बजाय निर्देशांक साझा करें।</string>
+    <string name="enter_coordinates_instead">GPS की जगह निर्देशांक दर्ज करें</string>
+    <string name="use_gps_instead">GPS स्थान इस्तेमाल करें</string>
+    <string name="hint_latitude">अक्षांश</string>
+    <string name="hint_longitude">देशांतर</string>
+    <string name="error_invalid_latitude">अक्षांश -90 और 90 के बीच की संख्या होनी चाहिए।</string>
+    <string name="error_invalid_longitude">देशांतर -180 और 180 के बीच की संख्या होनी चाहिए।</string>
 </resources>

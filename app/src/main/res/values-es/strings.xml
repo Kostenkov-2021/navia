@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Explorar. Mantén y mueve el dedo para leer el mapa.</string>
     <string name="hint_double_tap_options">Levanta el dedo y toca dos veces para ver opciones.</string>
     <string name="whats_new_title">Novedades</string>
-    <string name="whats_new_message">Datos de mapa nuevos: los mapas se han reconstruido con datos más recientes. Cuando el mapa del lugar donde estás está desactualizado, aparece el botón Actualizar mapa en la pantalla del mapa. Tus puntos, favoritos y lugares renombrados se conservan.\n\nSimulación del sonido: sonidos más variados, incluidos aviones cerca de los aeropuertos.</string>
+    <string name="whats_new_message">Lugares de otras aplicaciones: comparte con Navia un lugar o un enlace de mapa de Google Maps, OpenStreetMap u otra aplicación, y muéstralo en el mapa o guárdalo como punto.\n\nAñadir punto: ahora puedes escribir las coordenadas en lugar de usar el GPS.</string>
+    <string name="shared_place_title">Lugar de otra aplicación</string>
+    <string name="shared_place_show">Mostrar en el mapa</string>
+    <string name="shared_place_save">Guardar como punto</string>
+    <string name="shared_place_default_name">Lugar compartido</string>
+    <string name="shared_place_not_found">No se encontró ningún lugar. Comparte un enlace o texto con coordenadas, por ejemplo un enlace geo: o de Google Maps.</string>
+    <string name="shared_place_resolving">Buscando el lugar…</string>
+    <string name="shared_place_resolve_failed">No se pudo leer el lugar de este enlace. Comprueba tu conexión a internet o comparte las coordenadas.</string>
+    <string name="enter_coordinates_instead">Introducir coordenadas en lugar del GPS</string>
+    <string name="use_gps_instead">Usar la ubicación GPS</string>
+    <string name="hint_latitude">Latitud</string>
+    <string name="hint_longitude">Longitud</string>
+    <string name="error_invalid_latitude">La latitud debe ser un número entre -90 y 90.</string>
+    <string name="error_invalid_longitude">La longitud debe ser un número entre -180 y 180.</string>
 </resources>

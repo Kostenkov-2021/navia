@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">探索。按住並移動手指來朗讀地圖。</string>
     <string name="hint_double_tap_options">提起手指並輕按兩下查看選項。</string>
     <string name="whats_new_title">新功能</string>
-    <string name="whats_new_message">新地圖資料：地圖已用較新的資料重新建立。當你所在位置的地圖過舊時，地圖畫面上會出現 更新地圖 按鈕。你自己的地點、收藏和改過名稱的地方都會保留。\n\n聲音模擬：聲音更多變化，包括機場附近的飛機。</string>
+    <string name="whats_new_message">來自其他應用程式的地點：把 Google 地圖、OpenStreetMap 或其他應用程式中的地點或地圖連結分享給 Navia，然後在地圖上顯示或儲存為點。\n\n新增點：現在可以輸入座標，而不必使用 GPS。</string>
+    <string name="shared_place_title">來自其他應用程式的地點</string>
+    <string name="shared_place_show">在地圖上顯示</string>
+    <string name="shared_place_save">儲存為點</string>
+    <string name="shared_place_default_name">分享的地點</string>
+    <string name="shared_place_not_found">找不到地點。請分享附有座標的連結或文字，例如 geo: 連結或 Google 地圖連結。</string>
+    <string name="shared_place_resolving">正在尋找地點…</string>
+    <string name="shared_place_resolve_failed">無法從此連結讀取地點。請檢查網絡連線，或改為分享座標。</string>
+    <string name="enter_coordinates_instead">輸入座標而不使用 GPS</string>
+    <string name="use_gps_instead">使用 GPS 位置</string>
+    <string name="hint_latitude">緯度</string>
+    <string name="hint_longitude">經度</string>
+    <string name="error_invalid_latitude">緯度必須是 -90 至 90 之間的數字。</string>
+    <string name="error_invalid_longitude">經度必須是 -180 至 180 之間的數字。</string>
 </resources>

@@ -566,5 +566,18 @@
     <string name="content_description_explore_map_hint">Tutki. Pidä ja liikuta sormea lukeaksesi karttaa.</string>
     <string name="hint_double_tap_options">Nosta sormi ja kaksoisnapauta nähdäksesi vaihtoehdot.</string>
     <string name="whats_new_title">Uutta</string>
-    <string name="whats_new_message">Uudet karttatiedot: kartat on rakennettu uudelleen uudemmista tiedoista. Kun sijaintisi kartta on vanhentunut, karttanäkymään ilmestyy painike Päivitä kartta. Omat pisteesi, suosikkisi ja uudelleen nimeämäsi paikat säilyvät.\n\nÄänisimulaatio: monipuolisempia ääniä, muun muassa lentokoneita lentoasemien lähellä.</string>
+    <string name="whats_new_message">Paikat muista sovelluksista: jaa paikka tai karttalinkki Google Mapsista, OpenStreetMapista tai muusta sovelluksesta Navialle ja näytä se kartalla tai tallenna pisteenä.\n\nLisää piste: voit nyt kirjoittaa koordinaatit GPS:n käyttämisen sijaan.</string>
+    <string name="shared_place_title">Paikka toisesta sovelluksesta</string>
+    <string name="shared_place_show">Näytä kartalla</string>
+    <string name="shared_place_save">Tallenna pisteenä</string>
+    <string name="shared_place_default_name">Jaettu paikka</string>
+    <string name="shared_place_not_found">Paikkaa ei löytynyt. Jaa linkki tai teksti, jossa on koordinaatit, esimerkiksi geo:-linkki tai Google Maps -linkki.</string>
+    <string name="shared_place_resolving">Haetaan paikkaa…</string>
+    <string name="shared_place_resolve_failed">Paikkaa ei voitu lukea tästä linkistä. Tarkista internetyhteys tai jaa koordinaatit.</string>
+    <string name="enter_coordinates_instead">Syötä koordinaatit GPS:n sijaan</string>
+    <string name="use_gps_instead">Käytä GPS-sijaintia</string>
+    <string name="hint_latitude">Leveysaste</string>
+    <string name="hint_longitude">Pituusaste</string>
+    <string name="error_invalid_latitude">Leveysasteen on oltava luku väliltä -90 - 90.</string>
+    <string name="error_invalid_longitude">Pituusasteen on oltava luku väliltä -180 - 180.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">പര്യവേക്ഷണം ചെയ്യുക. മാപ്പ് വായിക്കാൻ വിരൽ അമർത്തിപ്പിടിച്ച് നീക്കുക.</string>
     <string name="hint_double_tap_options">ഓപ്ഷനുകൾക്കായി വിരൽ ഉയർത്തി രണ്ടുതവണ ടാപ്പ് ചെയ്യുക.</string>
     <string name="whats_new_title">പുതിയതെന്ത്</string>
-    <string name="whats_new_message">പുതിയ മാപ്പ് ഡാറ്റ: പുതിയ ഡാറ്റയിൽ നിന്ന് മാപ്പുകൾ വീണ്ടും നിർമ്മിച്ചു. നിങ്ങൾ ഉള്ള സ്ഥലത്തിന്റെ മാപ്പ് പഴയതാകുമ്പോൾ മാപ്പ് സ്ക്രീനിൽ മാപ്പ് അപ്ഡേറ്റ് ചെയ്യുക ബട്ടൺ കാണിക്കും. നിങ്ങളുടെ സ്വന്തം പോയിന്റുകൾ, പ്രിയപ്പെട്ടവ, പേര് മാറ്റിയ സ്ഥലങ്ങൾ എന്നിവ നിലനിൽക്കും.\n\nശബ്ദ സിമുലേഷൻ: വിമാനത്താവളങ്ങൾക്ക് സമീപമുള്ള വിമാനങ്ങൾ ഉൾപ്പെടെ കൂടുതൽ വൈവിധ്യമാർന്ന ശബ്ദങ്ങൾ.</string>
+    <string name="whats_new_message">മറ്റ് ആപ്പുകളിൽ നിന്നുള്ള സ്ഥലങ്ങൾ: Google Maps, OpenStreetMap അല്ലെങ്കിൽ മറ്റൊരു ആപ്പിൽ നിന്ന് ഒരു സ്ഥലമോ മാപ്പ് ലിങ്കോ Navia-യുമായി പങ്കിടുക, എന്നിട്ട് മാപ്പിൽ കാണിക്കുകയോ പോയിന്റായി സംരക്ഷിക്കുകയോ ചെയ്യുക.\n\nപോയിന്റ് ചേർക്കുക: ഇനി GPS-ന് പകരം കോർഡിനേറ്റുകൾ ടൈപ്പ് ചെയ്യാം.</string>
+    <string name="shared_place_title">മറ്റൊരു ആപ്പിൽ നിന്നുള്ള സ്ഥലം</string>
+    <string name="shared_place_show">മാപ്പിൽ കാണിക്കുക</string>
+    <string name="shared_place_save">പോയിന്റായി സംരക്ഷിക്കുക</string>
+    <string name="shared_place_default_name">പങ്കിട്ട സ്ഥലം</string>
+    <string name="shared_place_not_found">സ്ഥലം കണ്ടെത്തിയില്ല. കോർഡിനേറ്റുകളുള്ള ഒരു ലിങ്കോ ടെക്സ്റ്റോ പങ്കിടുക, ഉദാഹരണത്തിന് geo: ലിങ്ക് അല്ലെങ്കിൽ Google Maps ലിങ്ക്.</string>
+    <string name="shared_place_resolving">സ്ഥലം തിരയുന്നു…</string>
+    <string name="shared_place_resolve_failed">ഈ ലിങ്കിൽ നിന്ന് സ്ഥലം വായിക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക, അല്ലെങ്കിൽ പകരം കോർഡിനേറ്റുകൾ പങ്കിടുക.</string>
+    <string name="enter_coordinates_instead">GPS-ന് പകരം കോർഡിനേറ്റുകൾ നൽകുക</string>
+    <string name="use_gps_instead">GPS ലൊക്കേഷൻ ഉപയോഗിക്കുക</string>
+    <string name="hint_latitude">അക്ഷാംശം</string>
+    <string name="hint_longitude">രേഖാംശം</string>
+    <string name="error_invalid_latitude">അക്ഷാംശം -90 നും 90 നും ഇടയിലുള്ള സംഖ്യയായിരിക്കണം.</string>
+    <string name="error_invalid_longitude">രേഖാംശം -180 നും 180 നും ഇടയിലുള്ള സംഖ്യയായിരിക്കണം.</string>
 </resources>

@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Utforsk. Hold og beveg fingeren for å lese kartet.</string>
     <string name="hint_double_tap_options">Løft og dobbelttrykk for valg.</string>
     <string name="whats_new_title">Nyheter</string>
-    <string name="whats_new_message">Nye kartdata: kartene er bygget på nytt fra nyere data. Når kartet over stedet der du er er utdatert, vises knappen Oppdater kart på kartskjermen. Dine egne punkter, favoritter og omdøpte steder beholdes.\n\nLydsimulering: mer varierte lyder, blant annet fly nær flyplasser.</string>
+    <string name="whats_new_message">Steder fra andre apper: del et sted eller en kartlenke fra Google Maps, OpenStreetMap eller en annen app med Navia, og vis det på kartet eller lagre det som et punkt.\n\nLegg til punkt: du kan nå skrive inn koordinater i stedet for å bruke GPS.</string>
+    <string name="shared_place_title">Sted fra en annen app</string>
+    <string name="shared_place_show">Vis på kartet</string>
+    <string name="shared_place_save">Lagre som punkt</string>
+    <string name="shared_place_default_name">Delt sted</string>
+    <string name="shared_place_not_found">Fant ikke noe sted. Del en lenke eller tekst med koordinater, for eksempel en geo:-lenke eller en Google Maps-lenke.</string>
+    <string name="shared_place_resolving">Finner stedet…</string>
+    <string name="shared_place_resolve_failed">Kunne ikke lese stedet fra denne lenken. Sjekk internettforbindelsen, eller del koordinatene i stedet.</string>
+    <string name="enter_coordinates_instead">Skriv inn koordinater i stedet for GPS</string>
+    <string name="use_gps_instead">Bruk GPS-posisjon</string>
+    <string name="hint_latitude">Breddegrad</string>
+    <string name="hint_longitude">Lengdegrad</string>
+    <string name="error_invalid_latitude">Breddegrad må være et tall mellom -90 og 90.</string>
+    <string name="error_invalid_longitude">Lengdegrad må være et tall mellom -180 og 180.</string>
 </resources>

@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">Erkunden. Finger halten und bewegen, um die Karte zu lesen.</string>
     <string name="hint_double_tap_options">Loslassen und doppelt tippen für Optionen.</string>
     <string name="whats_new_title">Neuigkeiten</string>
-    <string name="whats_new_message">Neue Kartendaten: Die Karten wurden aus neueren Daten neu erstellt. Wenn die Karte deines Standorts veraltet ist, erscheint auf dem Kartenbildschirm die Schaltfläche Karte aktualisieren. Deine eigenen Punkte, Favoriten und umbenannten Orte bleiben erhalten.\n\nKlangsimulation: abwechslungsreichere Klänge, darunter Flugzeuge in der Nähe von Flughäfen.</string>
+    <string name="whats_new_message">Orte aus anderen Apps: Teilen Sie einen Ort oder Kartenlink aus Google Maps, OpenStreetMap oder einer anderen App mit Navia und zeigen Sie ihn auf der Karte oder speichern Sie ihn als Punkt.\n\nPunkt hinzufügen: Sie können jetzt die Koordinaten eingeben, statt GPS zu verwenden.</string>
+    <string name="shared_place_title">Ort aus einer anderen App</string>
+    <string name="shared_place_show">Auf der Karte zeigen</string>
+    <string name="shared_place_save">Als Punkt speichern</string>
+    <string name="shared_place_default_name">Geteilter Ort</string>
+    <string name="shared_place_not_found">Kein Ort gefunden. Teilen Sie einen Link oder Text mit Koordinaten, zum Beispiel einen geo:-Link oder einen Google-Maps-Link.</string>
+    <string name="shared_place_resolving">Ort wird gesucht…</string>
+    <string name="shared_place_resolve_failed">Der Ort konnte aus diesem Link nicht gelesen werden. Prüfen Sie Ihre Internetverbindung oder teilen Sie stattdessen die Koordinaten.</string>
+    <string name="enter_coordinates_instead">Koordinaten statt GPS eingeben</string>
+    <string name="use_gps_instead">GPS-Standort verwenden</string>
+    <string name="hint_latitude">Breitengrad</string>
+    <string name="hint_longitude">Längengrad</string>
+    <string name="error_invalid_latitude">Der Breitengrad muss eine Zahl zwischen -90 und 90 sein.</string>
+    <string name="error_invalid_longitude">Der Längengrad muss eine Zahl zwischen -180 und 180 sein.</string>
 </resources>

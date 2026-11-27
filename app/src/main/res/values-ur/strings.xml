@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">دریافت کریں۔ نقشہ پڑھنے کے لیے انگلی رکھ کر حرکت دیں۔</string>
     <string name="hint_double_tap_options">اختیارات کے لیے انگلی اٹھا کر دو بار تھپتھپائیں۔</string>
     <string name="whats_new_title">نیا کیا ہے</string>
-    <string name="whats_new_message">نقشے کا نیا ڈیٹا: نقشے نئے ڈیٹا سے دوبارہ بنائے گئے ہیں۔ جب آپ کے مقام کا نقشہ پرانا ہو تو نقشے کی اسکرین پر نقشہ اپ ڈیٹ کریں بٹن ظاہر ہوتا ہے۔ آپ کے اپنے نقطے، پسندیدہ اور نام بدلے ہوئے مقامات برقرار رہتے ہیں۔\n\nآواز کی سمولیشن: زیادہ متنوع آوازیں، جن میں ہوائی اڈوں کے قریب طیارے بھی شامل ہیں۔</string>
+    <string name="whats_new_message">دوسری ایپس سے مقامات: Google Maps، OpenStreetMap یا کسی اور ایپ سے کوئی جگہ یا نقشے کا لنک Navia کے ساتھ شیئر کریں، پھر اسے نقشے پر دکھائیں یا پوائنٹ کے طور پر محفوظ کریں۔\n\nپوائنٹ شامل کریں: اب آپ GPS کے بجائے نقاط ٹائپ کر سکتے ہیں۔</string>
+    <string name="shared_place_title">دوسری ایپ سے جگہ</string>
+    <string name="shared_place_show">نقشے پر دکھائیں</string>
+    <string name="shared_place_save">پوائنٹ کے طور پر محفوظ کریں</string>
+    <string name="shared_place_default_name">شیئر کی گئی جگہ</string>
+    <string name="shared_place_not_found">کوئی جگہ نہیں ملی۔ نقاط والا لنک یا متن شیئر کریں، مثلاً geo: لنک یا Google Maps لنک۔</string>
+    <string name="shared_place_resolving">جگہ تلاش کی جا رہی ہے…</string>
+    <string name="shared_place_resolve_failed">اس لنک سے جگہ نہیں پڑھی جا سکی۔ اپنا انٹرنیٹ کنکشن چیک کریں، یا اس کے بجائے نقاط شیئر کریں۔</string>
+    <string name="enter_coordinates_instead">GPS کے بجائے نقاط درج کریں</string>
+    <string name="use_gps_instead">GPS مقام استعمال کریں</string>
+    <string name="hint_latitude">عرض بلد</string>
+    <string name="hint_longitude">طول بلد</string>
+    <string name="error_invalid_latitude">عرض بلد -90 اور 90 کے درمیان ایک عدد ہونا چاہیے۔</string>
+    <string name="error_invalid_longitude">طول بلد -180 اور 180 کے درمیان ایک عدد ہونا چاہیے۔</string>
 </resources>

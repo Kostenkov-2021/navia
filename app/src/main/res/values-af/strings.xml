@@ -566,5 +566,18 @@
     <string name="content_description_explore_map_hint">Verken. Hou en beweeg jou vinger om die kaart te lees.</string>
     <string name="hint_double_tap_options">Lig op en dubbeltik vir opsies.</string>
     <string name="whats_new_title">Wat\'s nuut</string>
-    <string name="whats_new_message">Nuwe kaartdata: die kaarte is herbou uit nuwer data. Wanneer die kaart waar jy is verouderd is, verskyn die knoppie Dateer kaart op op die kaartskerm. Jou eie punte, gunstelinge en hernoemde plekke bly behoue.\n\nKlanksimulasie: meer gevarieerde klanke, insluitend vliegtuie naby lughawens.</string>
+    <string name="whats_new_message">Plekke uit ander toepassings: deel \'n plek of kaartskakel van Google Maps, OpenStreetMap of \'n ander toepassing met Navia, en wys dit dan op die kaart of stoor dit as \'n punt.\n\nVoeg punt by: jy kan nou die koördinate intik in plaas van GPS te gebruik.</string>
+    <string name="shared_place_title">Plek van \'n ander toepassing</string>
+    <string name="shared_place_show">Wys op kaart</string>
+    <string name="shared_place_save">Stoor as punt</string>
+    <string name="shared_place_default_name">Gedeelde plek</string>
+    <string name="shared_place_not_found">Geen plek gevind nie. Deel \'n skakel of teks met koördinate, byvoorbeeld \'n geo:-skakel of \'n Google Maps-skakel.</string>
+    <string name="shared_place_resolving">Soek die plek…</string>
+    <string name="shared_place_resolve_failed">Kon nie die plek uit hierdie skakel lees nie. Kontroleer jou internetverbinding, of deel eerder die koördinate.</string>
+    <string name="enter_coordinates_instead">Voer koördinate in plaas van GPS in</string>
+    <string name="use_gps_instead">Gebruik GPS-ligging</string>
+    <string name="hint_latitude">Breedtegraad</string>
+    <string name="hint_longitude">Lengtegraad</string>
+    <string name="error_invalid_latitude">Breedtegraad moet \'n getal tussen -90 en 90 wees.</string>
+    <string name="error_invalid_longitude">Lengtegraad moet \'n getal tussen -180 en 180 wees.</string>
 </resources>

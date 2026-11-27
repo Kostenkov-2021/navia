@@ -567,5 +567,18 @@
     <string name="content_description_explore_map_hint">استكشاف. ثبّت إصبعك وحرّكه لقراءة الخريطة.</string>
     <string name="hint_double_tap_options">ارفع إصبعك وانقر مرتين للخيارات.</string>
     <string name="whats_new_title">ما الجديد</string>
-    <string name="whats_new_message">بيانات خرائط جديدة: أُعيد بناء الخرائط من بيانات أحدث. عندما تكون خريطة مكانك قديمة، يظهر زر تحديث الخريطة في شاشة الخريطة. تبقى نقاطك الخاصة ومفضلتك والأماكن التي غيّرت أسماءها كما هي.\n\nمحاكاة الصوت: أصوات أكثر تنوعًا، منها الطائرات قرب المطارات.</string>
+    <string name="whats_new_message">أماكن من تطبيقات أخرى: شارك مكانًا أو رابط خريطة من خرائط Google أو OpenStreetMap أو أي تطبيق آخر مع Navia، ثم اعرضه على الخريطة أو احفظه كنقطة.\n\nإضافة نقطة: يمكنك الآن كتابة الإحداثيات بدلًا من استخدام GPS.</string>
+    <string name="shared_place_title">مكان من تطبيق آخر</string>
+    <string name="shared_place_show">عرض على الخريطة</string>
+    <string name="shared_place_save">حفظ كنقطة</string>
+    <string name="shared_place_default_name">مكان مشترك</string>
+    <string name="shared_place_not_found">لم يتم العثور على مكان. شارك رابطًا أو نصًا يحتوي على إحداثيات، مثل رابط geo: أو رابط خرائط Google.</string>
+    <string name="shared_place_resolving">جارٍ البحث عن المكان…</string>
+    <string name="shared_place_resolve_failed">تعذّرت قراءة المكان من هذا الرابط. تحقق من اتصالك بالإنترنت، أو شارك الإحداثيات بدلًا من ذلك.</string>
+    <string name="enter_coordinates_instead">إدخال الإحداثيات بدلًا من GPS</string>
+    <string name="use_gps_instead">استخدام موقع GPS</string>
+    <string name="hint_latitude">خط العرض</string>
+    <string name="hint_longitude">خط الطول</string>
+    <string name="error_invalid_latitude">يجب أن يكون خط العرض رقمًا بين -90 و90.</string>
+    <string name="error_invalid_longitude">يجب أن يكون خط الطول رقمًا بين -180 و180.</string>
 </resources>

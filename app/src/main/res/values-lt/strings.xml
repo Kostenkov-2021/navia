@@ -555,5 +555,18 @@
     <string name="content_description_explore_map_hint">Tyrinėti. Laikykite ir judinkite pirštą, kad skaitytumėte žemėlapį.</string>
     <string name="hint_double_tap_options">Atitraukite pirštą ir bakstelėkite dukart, kad matytumėte parinktis.</string>
     <string name="whats_new_title">Kas naujo</string>
-    <string name="whats_new_message">Nauji žemėlapių duomenys: žemėlapiai sukurti iš naujo pagal naujesnius duomenis. Kai vietos, kurioje esate, žemėlapis pasenęs, žemėlapio ekrane atsiranda mygtukas Atnaujinti žemėlapį. Jūsų pačių taškai, mėgstamiausi ir pervadintos vietos išlieka.\n\nGarso imitacija: įvairesni garsai, įskaitant lėktuvus netoli oro uostų.</string>
+    <string name="whats_new_message">Vietos iš kitų programų: bendrinkite su „Navia“ vietą ar žemėlapio nuorodą iš „Google Maps“, „OpenStreetMap“ ar kitos programos, tada parodykite ją žemėlapyje arba išsaugokite kaip tašką.\n\nTaško pridėjimas: dabar galite įvesti koordinates vietoj GPS.</string>
+    <string name="shared_place_title">Vieta iš kitos programos</string>
+    <string name="shared_place_show">Rodyti žemėlapyje</string>
+    <string name="shared_place_save">Išsaugoti kaip tašką</string>
+    <string name="shared_place_default_name">Bendrinama vieta</string>
+    <string name="shared_place_not_found">Vieta nerasta. Bendrinkite nuorodą ar tekstą su koordinatėmis, pavyzdžiui, geo: nuorodą arba „Google Maps“ nuorodą.</string>
+    <string name="shared_place_resolving">Ieškoma vietos…</string>
+    <string name="shared_place_resolve_failed">Nepavyko nuskaityti vietos iš šios nuorodos. Patikrinkite interneto ryšį arba bendrinkite koordinates.</string>
+    <string name="enter_coordinates_instead">Įvesti koordinates vietoj GPS</string>
+    <string name="use_gps_instead">Naudoti GPS vietą</string>
+    <string name="hint_latitude">Platuma</string>
+    <string name="hint_longitude">Ilguma</string>
+    <string name="error_invalid_latitude">Platuma turi būti skaičius nuo -90 iki 90.</string>
+    <string name="error_invalid_longitude">Ilguma turi būti skaičius nuo -180 iki 180.</string>
 </resources>

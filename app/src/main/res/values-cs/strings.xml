@@ -566,5 +566,18 @@
     <string name="content_description_explore_map_hint">Prozkoumat. Podržte a posouvejte prst pro čtení mapy.</string>
     <string name="hint_double_tap_options">Zvedněte prst a dvakrát klepněte pro možnosti.</string>
     <string name="whats_new_title">Co je nového</string>
-    <string name="whats_new_message">Nová mapová data: mapy byly znovu sestaveny z novějších dat. Když je mapa místa, kde jste, zastaralá, na obrazovce mapy se objeví tlačítko Aktualizovat mapu. Vaše vlastní body, oblíbená a přejmenovaná místa zůstanou zachována.\n\nSimulace zvuku: rozmanitější zvuky, včetně letadel poblíž letišť.</string>
+    <string name="whats_new_message">Místa z jiných aplikací: sdílejte s Navií místo nebo odkaz na mapu z Google Maps, OpenStreetMap či jiné aplikace a zobrazte je na mapě nebo je uložte jako bod.\n\nPřidání bodu: souřadnice teď můžete zadat ručně místo použití GPS.</string>
+    <string name="shared_place_title">Místo z jiné aplikace</string>
+    <string name="shared_place_show">Zobrazit na mapě</string>
+    <string name="shared_place_save">Uložit jako bod</string>
+    <string name="shared_place_default_name">Sdílené místo</string>
+    <string name="shared_place_not_found">Nebylo nalezeno žádné místo. Sdílejte odkaz nebo text se souřadnicemi, například odkaz geo: nebo odkaz na Google Maps.</string>
+    <string name="shared_place_resolving">Hledám místo…</string>
+    <string name="shared_place_resolve_failed">Z tohoto odkazu se nepodařilo přečíst místo. Zkontrolujte připojení k internetu nebo sdílejte souřadnice.</string>
+    <string name="enter_coordinates_instead">Zadat souřadnice místo GPS</string>
+    <string name="use_gps_instead">Použít polohu z GPS</string>
+    <string name="hint_latitude">Zeměpisná šířka</string>
+    <string name="hint_longitude">Zeměpisná délka</string>
+    <string name="error_invalid_latitude">Zeměpisná šířka musí být číslo od -90 do 90.</string>
+    <string name="error_invalid_longitude">Zeměpisná délka musí být číslo od -180 do 180.</string>
 </resources>
