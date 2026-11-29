@@ -581,4 +581,10 @@
     <string name="hint_longitude">Längengrad</string>
     <string name="error_invalid_latitude">Der Breitengrad muss eine Zahl zwischen -90 und 90 sein.</string>
     <string name="error_invalid_longitude">Der Längengrad muss eine Zahl zwischen -180 und 180 sein.</string>
+    <string name="tts_engine_title">Sprachausgabe-Engine</string>
+    <string name="tts_engine_default">Systemstandard (die Engine, die auch TalkBack nutzt)</string>
+    <string name="tts_engine_language_missing">Die Engine %1$s hat keine Stimme für %2$s. Sie spricht weiter in ihrer eigenen Standardsprache.</string>
+    <string name="tts_engine_failed">Die Engine %1$s konnte nicht gestartet werden. Der Systemstandard wird verwendet.</string>
+    <string name="filter_select_all">Alle auswählen</string>
+    <string name="filter_clear_all">Alle abwählen</string>
 </resources>

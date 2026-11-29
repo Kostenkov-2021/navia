@@ -581,4 +581,10 @@
     <string name="hint_longitude">రేఖాంశం</string>
     <string name="error_invalid_latitude">అక్షాంశం -90 నుండి 90 మధ్య సంఖ్య అయి ఉండాలి.</string>
     <string name="error_invalid_longitude">రేఖాంశం -180 నుండి 180 మధ్య సంఖ్య అయి ఉండాలి.</string>
+    <string name="tts_engine_title">స్పీచ్ ఇంజిన్</string>
+    <string name="tts_engine_default">సిస్టమ్ డిఫాల్ట్ (TalkBack ఉపయోగించే ఇంజిన్)</string>
+    <string name="tts_engine_language_missing">స్పీచ్ ఇంజిన్ %1$s కు %2$s కోసం స్వరం లేదు. అది తన డిఫాల్ట్ భాషలోనే మాట్లాడుతూ ఉంటుంది.</string>
+    <string name="tts_engine_failed">స్పీచ్ ఇంజిన్ %1$s ను ప్రారంభించలేకపోయాం. సిస్టమ్ డిఫాల్ట్ ఉపయోగిస్తున్నాం.</string>
+    <string name="filter_select_all">అన్నీ ఎంచుకోండి</string>
+    <string name="filter_clear_all">అన్నీ తొలగించండి</string>
 </resources>

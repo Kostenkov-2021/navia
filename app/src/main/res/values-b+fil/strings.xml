@@ -581,4 +581,10 @@
     <string name="hint_longitude">Longitude</string>
     <string name="error_invalid_latitude">Ang latitude ay dapat na numero sa pagitan ng -90 at 90.</string>
     <string name="error_invalid_longitude">Ang longitude ay dapat na numero sa pagitan ng -180 at 180.</string>
+    <string name="tts_engine_title">Speech engine</string>
+    <string name="tts_engine_default">Default ng system (ang engine na ginagamit ng TalkBack)</string>
+    <string name="tts_engine_language_missing">Walang boses ang speech engine na %1$s para sa %2$s. Patuloy itong magsasalita sa sarili nitong default na wika.</string>
+    <string name="tts_engine_failed">Hindi masimulan ang speech engine na %1$s. Gagamitin ang default ng system.</string>
+    <string name="filter_select_all">Piliin lahat</string>
+    <string name="filter_clear_all">I-clear lahat</string>
 </resources>

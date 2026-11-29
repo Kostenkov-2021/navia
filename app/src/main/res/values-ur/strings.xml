@@ -581,4 +581,10 @@
     <string name="hint_longitude">طول بلد</string>
     <string name="error_invalid_latitude">عرض بلد -90 اور 90 کے درمیان ایک عدد ہونا چاہیے۔</string>
     <string name="error_invalid_longitude">طول بلد -180 اور 180 کے درمیان ایک عدد ہونا چاہیے۔</string>
+    <string name="tts_engine_title">اسپیچ انجن</string>
+    <string name="tts_engine_default">سسٹم ڈیفالٹ (وہی انجن جو TalkBack استعمال کرتا ہے)</string>
+    <string name="tts_engine_language_missing">اسپیچ انجن %1$s کے پاس %2$s کے لیے کوئی آواز نہیں ہے۔ یہ اپنی ڈیفالٹ زبان میں بولتا رہے گا۔</string>
+    <string name="tts_engine_failed">اسپیچ انجن %1$s شروع نہیں ہو سکا۔ سسٹم ڈیفالٹ استعمال کیا جا رہا ہے۔</string>
+    <string name="filter_select_all">سب منتخب کریں</string>
+    <string name="filter_clear_all">سب صاف کریں</string>
 </resources>

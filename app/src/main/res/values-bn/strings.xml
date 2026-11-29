@@ -581,4 +581,10 @@
     <string name="hint_longitude">দ্রাঘিমাংশ</string>
     <string name="error_invalid_latitude">অক্ষাংশ অবশ্যই -90 থেকে 90 এর মধ্যে একটি সংখ্যা হতে হবে।</string>
     <string name="error_invalid_longitude">দ্রাঘিমাংশ অবশ্যই -180 থেকে 180 এর মধ্যে একটি সংখ্যা হতে হবে।</string>
+    <string name="tts_engine_title">স্পিচ ইঞ্জিন</string>
+    <string name="tts_engine_default">সিস্টেম ডিফল্ট (TalkBack যে ইঞ্জিন ব্যবহার করে)</string>
+    <string name="tts_engine_language_missing">%1$s স্পিচ ইঞ্জিনে %2$s-এর জন্য কোনো কণ্ঠ নেই। এটি নিজের ডিফল্ট ভাষায় কথা বলতে থাকবে।</string>
+    <string name="tts_engine_failed">%1$s স্পিচ ইঞ্জিন চালু করা যায়নি। সিস্টেম ডিফল্ট ব্যবহার করা হচ্ছে।</string>
+    <string name="filter_select_all">সব নির্বাচন করুন</string>
+    <string name="filter_clear_all">সব মুছুন</string>
 </resources>

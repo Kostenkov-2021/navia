@@ -581,4 +581,10 @@
     <string name="hint_longitude">રેખાંશ</string>
     <string name="error_invalid_latitude">અક્ષાંશ -90 અને 90 વચ્ચેની સંખ્યા હોવી જોઈએ.</string>
     <string name="error_invalid_longitude">રેખાંશ -180 અને 180 વચ્ચેની સંખ્યા હોવી જોઈએ.</string>
+    <string name="tts_engine_title">સ્પીચ એન્જિન</string>
+    <string name="tts_engine_default">સિસ્ટમ ડિફોલ્ટ (TalkBack જે એન્જિન વાપરે છે)</string>
+    <string name="tts_engine_language_missing">સ્પીચ એન્જિન %1$s પાસે %2$s માટે કોઈ અવાજ નથી. તે પોતાની ડિફોલ્ટ ભાષામાં બોલવાનું ચાલુ રાખે છે.</string>
+    <string name="tts_engine_failed">સ્પીચ એન્જિન %1$s શરૂ થઈ શક્યું નથી. સિસ્ટમ ડિફોલ્ટ વપરાય છે.</string>
+    <string name="filter_select_all">બધું પસંદ કરો</string>
+    <string name="filter_clear_all">બધું સાફ કરો</string>
 </resources>

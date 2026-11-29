@@ -581,4 +581,10 @@
     <string name="hint_longitude">ลองจิจูด</string>
     <string name="error_invalid_latitude">ละติจูดต้องเป็นตัวเลขระหว่าง -90 ถึง 90</string>
     <string name="error_invalid_longitude">ลองจิจูดต้องเป็นตัวเลขระหว่าง -180 ถึง 180</string>
+    <string name="tts_engine_title">เอนจินเสียงพูด</string>
+    <string name="tts_engine_default">ค่าเริ่มต้นของระบบ (เอนจินที่ TalkBack ใช้)</string>
+    <string name="tts_engine_language_missing">เอนจินเสียงพูด %1$s ไม่มีเสียงสำหรับ %2$s จะพูดด้วยภาษาเริ่มต้นของเอนจินต่อไป</string>
+    <string name="tts_engine_failed">เริ่มเอนจินเสียงพูด %1$s ไม่ได้ ใช้ค่าเริ่มต้นของระบบแทน</string>
+    <string name="filter_select_all">เลือกทั้งหมด</string>
+    <string name="filter_clear_all">ล้างทั้งหมด</string>
 </resources>

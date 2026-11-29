@@ -569,4 +569,10 @@
     <string name="hint_longitude">經度</string>
     <string name="error_invalid_latitude">緯度必須是 -90 至 90 之間的數字。</string>
     <string name="error_invalid_longitude">經度必須是 -180 至 180 之間的數字。</string>
+    <string name="tts_engine_title">語音引擎</string>
+    <string name="tts_engine_default">系統預設（TalkBack 使用的引擎）</string>
+    <string name="tts_engine_language_missing">語音引擎 %1$s 沒有 %2$s 的語音。它會繼續使用自己的預設語言朗讀。</string>
+    <string name="tts_engine_failed">無法啟動語音引擎 %1$s。正在使用系統預設引擎。</string>
+    <string name="filter_select_all">全選</string>
+    <string name="filter_clear_all">全部清除</string>
 </resources>

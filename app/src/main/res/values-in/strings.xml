@@ -581,4 +581,10 @@
     <string name="hint_longitude">Bujur</string>
     <string name="error_invalid_latitude">Lintang harus berupa angka antara -90 dan 90.</string>
     <string name="error_invalid_longitude">Bujur harus berupa angka antara -180 dan 180.</string>
+    <string name="tts_engine_title">Mesin ucapan</string>
+    <string name="tts_engine_default">Default sistem (mesin yang dipakai TalkBack)</string>
+    <string name="tts_engine_language_missing">Mesin ucapan %1$s tidak memiliki suara untuk %2$s. Mesin tetap berbicara dalam bahasa defaultnya.</string>
+    <string name="tts_engine_failed">Mesin ucapan %1$s tidak dapat dimulai. Menggunakan default sistem.</string>
+    <string name="filter_select_all">Pilih semua</string>
+    <string name="filter_clear_all">Hapus semua</string>
 </resources>

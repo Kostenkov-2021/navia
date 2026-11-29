@@ -581,4 +581,10 @@
     <string name="hint_longitude">रेखांश</string>
     <string name="error_invalid_latitude">अक्षांश -90 आणि 90 मधील संख्या असावी.</string>
     <string name="error_invalid_longitude">रेखांश -180 आणि 180 मधील संख्या असावी.</string>
+    <string name="tts_engine_title">स्पीच इंजिन</string>
+    <string name="tts_engine_default">सिस्टम डीफॉल्ट (TalkBack वापरते ते इंजिन)</string>
+    <string name="tts_engine_language_missing">स्पीच इंजिन %1$s कडे %2$s साठी आवाज नाही. ते स्वतःच्या डीफॉल्ट भाषेत बोलत राहील.</string>
+    <string name="tts_engine_failed">स्पीच इंजिन %1$s सुरू करता आले नाही. सिस्टम डीफॉल्ट वापरले जात आहे.</string>
+    <string name="filter_select_all">सर्व निवडा</string>
+    <string name="filter_clear_all">सर्व साफ करा</string>
 </resources>

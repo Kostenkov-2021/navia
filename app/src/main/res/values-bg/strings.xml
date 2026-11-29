@@ -580,4 +580,10 @@
     <string name="hint_longitude">Географска дължина</string>
     <string name="error_invalid_latitude">Географската ширина трябва да е число между -90 и 90.</string>
     <string name="error_invalid_longitude">Географската дължина трябва да е число между -180 и 180.</string>
+    <string name="tts_engine_title">Говорен механизъм</string>
+    <string name="tts_engine_default">По подразбиране в системата (механизмът на TalkBack)</string>
+    <string name="tts_engine_language_missing">Говорният механизъм %1$s няма глас за %2$s. Той продължава да говори на собствения си език по подразбиране.</string>
+    <string name="tts_engine_failed">Говорният механизъм %1$s не можа да се стартира. Използва се системният по подразбиране.</string>
+    <string name="filter_select_all">Избери всички</string>
+    <string name="filter_clear_all">Изчисти всички</string>
 </resources>

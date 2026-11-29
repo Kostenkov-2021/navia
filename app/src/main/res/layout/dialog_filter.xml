@@ -36,6 +36,31 @@
         android:paddingTop="12dp"
         android:paddingBottom="4dp" />
 
+    <!-- Check or clear every category at once. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/filter_select_all"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:text="@string/filter_select_all" />
+
+        <Button
+            android:id="@+id/filter_clear_all"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:text="@string/filter_clear_all" />
+    </LinearLayout>
+
     <!-- Fixed height, not wrap_content: this dialog has three buttons whose labels are too wide to
          sit in one row, so AlertDialog stacks them vertically (~216dp). With a wrap_content list the
          eleven categories made the dialog tall enough to push the third button ("Show Favorites")
@@ -44,7 +69,7 @@
          in the first place. 200dp still shows ~4 categories at a time and scrolls to the rest. -->
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="200dp">
+        android:layout_height="160dp">
 
         <LinearLayout
             android:id="@+id/filter_category_container"

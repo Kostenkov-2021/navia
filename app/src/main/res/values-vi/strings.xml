@@ -581,4 +581,10 @@
     <string name="hint_longitude">Kinh độ</string>
     <string name="error_invalid_latitude">Vĩ độ phải là số từ -90 đến 90.</string>
     <string name="error_invalid_longitude">Kinh độ phải là số từ -180 đến 180.</string>
+    <string name="tts_engine_title">Công cụ giọng nói</string>
+    <string name="tts_engine_default">Mặc định của hệ thống (công cụ TalkBack sử dụng)</string>
+    <string name="tts_engine_language_missing">Công cụ giọng nói %1$s không có giọng cho %2$s. Nó vẫn nói bằng ngôn ngữ mặc định của mình.</string>
+    <string name="tts_engine_failed">Không thể khởi động công cụ giọng nói %1$s. Đang dùng mặc định của hệ thống.</string>
+    <string name="filter_select_all">Chọn tất cả</string>
+    <string name="filter_clear_all">Bỏ chọn tất cả</string>
 </resources>

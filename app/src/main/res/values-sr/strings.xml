@@ -569,4 +569,10 @@
     <string name="hint_longitude">Географска дужина</string>
     <string name="error_invalid_latitude">Географска ширина мора бити број између -90 и 90.</string>
     <string name="error_invalid_longitude">Географска дужина мора бити број између -180 и 180.</string>
+    <string name="tts_engine_title">Мотор говора</string>
+    <string name="tts_engine_default">Подразумевани системски (мотор који користи TalkBack)</string>
+    <string name="tts_engine_language_missing">Мотор говора %1$s нема глас за %2$s. Наставља да говори на свом подразумеваном језику.</string>
+    <string name="tts_engine_failed">Мотор говора %1$s није могао да се покрене. Користи се подразумевани системски.</string>
+    <string name="filter_select_all">Изабери све</string>
+    <string name="filter_clear_all">Очисти све</string>
 </resources>

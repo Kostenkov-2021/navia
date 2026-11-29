@@ -1041,7 +1041,10 @@ public class MapActivity extends BaseActivity
 	 * multi-column width to get wrong, and it's the platform-standard pattern for an overflow menu.
 	 */
 	private void showMenu(View view) {
-		PopupMenu popupMenu = new PopupMenu(this, view);
+		// Anchored to the top bar, not to the "more" button: that button sits in the bottom row, so the
+		// menu would open upwards from there and start in the middle of the screen. Under the top bar
+		// it starts at the top, where the list is expected to begin when read with TalkBack.
+		PopupMenu popupMenu = new PopupMenu(this, binding.topBar, android.view.Gravity.END);
 		popupMenu.inflate(R.menu.menu_more_actions);
 		popupMenu.setOnMenuItemClickListener(item -> {
 			int id = item.getItemId();

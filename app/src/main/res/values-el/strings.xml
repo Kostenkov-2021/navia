@@ -581,4 +581,10 @@
     <string name="hint_longitude">Γεωγραφικό μήκος</string>
     <string name="error_invalid_latitude">Το γεωγραφικό πλάτος πρέπει να είναι αριθμός από -90 έως 90.</string>
     <string name="error_invalid_longitude">Το γεωγραφικό μήκος πρέπει να είναι αριθμός από -180 έως 180.</string>
+    <string name="tts_engine_title">Μηχανή ομιλίας</string>
+    <string name="tts_engine_default">Προεπιλογή συστήματος (η μηχανή που χρησιμοποιεί το TalkBack)</string>
+    <string name="tts_engine_language_missing">Η μηχανή ομιλίας %1$s δεν έχει φωνή για %2$s. Συνεχίζει να μιλά στην προεπιλεγμένη γλώσσα της.</string>
+    <string name="tts_engine_failed">Δεν ήταν δυνατή η εκκίνηση της μηχανής ομιλίας %1$s. Χρησιμοποιείται η προεπιλογή συστήματος.</string>
+    <string name="filter_select_all">Επιλογή όλων</string>
+    <string name="filter_clear_all">Απαλοιφή όλων</string>
 </resources>

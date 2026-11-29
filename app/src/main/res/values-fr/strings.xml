@@ -581,4 +581,10 @@
     <string name="hint_longitude">Longitude</string>
     <string name="error_invalid_latitude">La latitude doit être un nombre entre -90 et 90.</string>
     <string name="error_invalid_longitude">La longitude doit être un nombre entre -180 et 180.</string>
+    <string name="tts_engine_title">Moteur vocal</string>
+    <string name="tts_engine_default">Par défaut du système (le moteur utilisé par TalkBack)</string>
+    <string name="tts_engine_language_missing">Le moteur vocal %1$s n\'a pas de voix pour %2$s. Il continue de parler dans sa langue par défaut.</string>
+    <string name="tts_engine_failed">Impossible de démarrer le moteur vocal %1$s. Le moteur par défaut du système est utilisé.</string>
+    <string name="filter_select_all">Tout sélectionner</string>
+    <string name="filter_clear_all">Tout effacer</string>
 </resources>

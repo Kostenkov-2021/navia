@@ -581,4 +581,10 @@
     <string name="hint_longitude">രേഖാംശം</string>
     <string name="error_invalid_latitude">അക്ഷാംശം -90 നും 90 നും ഇടയിലുള്ള സംഖ്യയായിരിക്കണം.</string>
     <string name="error_invalid_longitude">രേഖാംശം -180 നും 180 നും ഇടയിലുള്ള സംഖ്യയായിരിക്കണം.</string>
+    <string name="tts_engine_title">സ്പീച്ച് എൻജിൻ</string>
+    <string name="tts_engine_default">സിസ്റ്റം ഡിഫോൾട്ട് (TalkBack ഉപയോഗിക്കുന്ന എൻജിൻ)</string>
+    <string name="tts_engine_language_missing">സ്പീച്ച് എൻജിൻ %1$s-ന് %2$s-നുള്ള ശബ്ദമില്ല. അത് സ്വന്തം ഡിഫോൾട്ട് ഭാഷയിൽ സംസാരിക്കുന്നത് തുടരും.</string>
+    <string name="tts_engine_failed">സ്പീച്ച് എൻജിൻ %1$s ആരംഭിക്കാനായില്ല. സിസ്റ്റം ഡിഫോൾട്ട് ഉപയോഗിക്കുന്നു.</string>
+    <string name="filter_select_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
+    <string name="filter_clear_all">എല്ലാം മായ്ക്കുക</string>
 </resources>

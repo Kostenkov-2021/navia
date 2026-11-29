@@ -230,6 +230,12 @@
     <string name="add_point_dialog_title">Add new point</string>
     <string name="action_save_node">Save node</string>
     <string name="action_reset_location">Reset location</string>
+    <string name="filter_select_all">Select all</string>
+    <string name="filter_clear_all">Clear all</string>
+    <string name="tts_engine_title">Speech engine</string>
+    <string name="tts_engine_default">System default (the engine TalkBack uses)</string>
+    <string name="tts_engine_language_missing">The speech engine %1$s has no voice for %2$s. It keeps speaking in its own default language.</string>
+    <string name="tts_engine_failed">Could not start the speech engine %1$s. Using the system default.</string>
     <string name="enter_coordinates_instead">Enter coordinates instead of GPS</string>
     <string name="use_gps_instead">Use GPS location</string>
     <string name="hint_latitude">Latitude</string>

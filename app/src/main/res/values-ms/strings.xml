@@ -581,4 +581,10 @@
     <string name="hint_longitude">Longitud</string>
     <string name="error_invalid_latitude">Latitud mestilah nombor antara -90 dan 90.</string>
     <string name="error_invalid_longitude">Longitud mestilah nombor antara -180 dan 180.</string>
+    <string name="tts_engine_title">Enjin pertuturan</string>
+    <string name="tts_engine_default">Lalai sistem (enjin yang digunakan TalkBack)</string>
+    <string name="tts_engine_language_missing">Enjin pertuturan %1$s tiada suara untuk %2$s. Ia terus bercakap dalam bahasa lalainya sendiri.</string>
+    <string name="tts_engine_failed">Enjin pertuturan %1$s tidak dapat dimulakan. Menggunakan lalai sistem.</string>
+    <string name="filter_select_all">Pilih semua</string>
+    <string name="filter_clear_all">Kosongkan semua</string>
 </resources>

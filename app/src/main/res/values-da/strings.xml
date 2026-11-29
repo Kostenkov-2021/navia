@@ -580,4 +580,10 @@
     <string name="hint_longitude">Længdegrad</string>
     <string name="error_invalid_latitude">Breddegrad skal være et tal mellem -90 og 90.</string>
     <string name="error_invalid_longitude">Længdegrad skal være et tal mellem -180 og 180.</string>
+    <string name="tts_engine_title">Talemotor</string>
+    <string name="tts_engine_default">Systemstandard (den motor, TalkBack bruger)</string>
+    <string name="tts_engine_language_missing">Talemotoren %1$s har ingen stemme til %2$s. Den bliver ved med at tale på sit eget standardsprog.</string>
+    <string name="tts_engine_failed">Kunne ikke starte talemotoren %1$s. Systemstandarden bruges.</string>
+    <string name="filter_select_all">Vælg alle</string>
+    <string name="filter_clear_all">Ryd alle</string>
 </resources>

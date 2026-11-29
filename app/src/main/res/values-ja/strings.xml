@@ -569,4 +569,10 @@
     <string name="hint_longitude">経度</string>
     <string name="error_invalid_latitude">緯度は -90 から 90 の数値にしてください。</string>
     <string name="error_invalid_longitude">経度は -180 から 180 の数値にしてください。</string>
+    <string name="tts_engine_title">音声合成エンジン</string>
+    <string name="tts_engine_default">システムの既定(TalkBack が使うエンジン)</string>
+    <string name="tts_engine_language_missing">音声合成エンジン %1$s には %2$s の音声がありません。エンジン自身の既定の言語で話し続けます。</string>
+    <string name="tts_engine_failed">音声合成エンジン %1$s を起動できませんでした。システムの既定を使用します。</string>
+    <string name="filter_select_all">すべて選択</string>
+    <string name="filter_clear_all">すべて解除</string>
 </resources>

@@ -581,4 +581,10 @@
     <string name="hint_longitude">Lengdargráða</string>
     <string name="error_invalid_latitude">Breiddargráða verður að vera tala á milli -90 og 90.</string>
     <string name="error_invalid_longitude">Lengdargráða verður að vera tala á milli -180 og 180.</string>
+    <string name="tts_engine_title">Talgervill</string>
+    <string name="tts_engine_default">Sjálfgefið kerfisins (vélin sem TalkBack notar)</string>
+    <string name="tts_engine_language_missing">Talgervillinn %1$s hefur enga rödd fyrir %2$s. Hann heldur áfram að tala á sínu sjálfgefna tungumáli.</string>
+    <string name="tts_engine_failed">Ekki tókst að ræsa talgervilinn %1$s. Sjálfgefið kerfisins er notað.</string>
+    <string name="filter_select_all">Velja allt</string>
+    <string name="filter_clear_all">Hreinsa allt</string>
 </resources>

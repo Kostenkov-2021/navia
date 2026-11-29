@@ -581,4 +581,10 @@
     <string name="hint_longitude">Hosszúság</string>
     <string name="error_invalid_latitude">A szélességnek -90 és 90 közötti számnak kell lennie.</string>
     <string name="error_invalid_longitude">A hosszúságnak -180 és 180 közötti számnak kell lennie.</string>
+    <string name="tts_engine_title">Beszédmotor</string>
+    <string name="tts_engine_default">Rendszer-alapértelmezett (a TalkBack által használt motor)</string>
+    <string name="tts_engine_language_missing">A(z) %1$s beszédmotornak nincs hangja a következő nyelvhez: %2$s. Továbbra is az alapértelmezett nyelvén beszél.</string>
+    <string name="tts_engine_failed">A(z) %1$s beszédmotort nem sikerült elindítani. A rendszer alapértelmezettjét használja.</string>
+    <string name="filter_select_all">Összes kijelölése</string>
+    <string name="filter_clear_all">Összes törlése</string>
 </resources>

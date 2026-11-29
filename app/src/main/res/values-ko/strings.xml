@@ -569,4 +569,10 @@
     <string name="hint_longitude">경도</string>
     <string name="error_invalid_latitude">위도는 -90에서 90 사이의 숫자여야 합니다.</string>
     <string name="error_invalid_longitude">경도는 -180에서 180 사이의 숫자여야 합니다.</string>
+    <string name="tts_engine_title">음성 엔진</string>
+    <string name="tts_engine_default">시스템 기본값 (TalkBack이 사용하는 엔진)</string>
+    <string name="tts_engine_language_missing">음성 엔진 %1$s에는 %2$s 음성이 없습니다. 엔진 자체의 기본 언어로 계속 말합니다.</string>
+    <string name="tts_engine_failed">음성 엔진 %1$s을(를) 시작할 수 없습니다. 시스템 기본값을 사용합니다.</string>
+    <string name="filter_select_all">모두 선택</string>
+    <string name="filter_clear_all">모두 해제</string>
 </resources>

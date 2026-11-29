@@ -4,6 +4,9 @@ package com.wikiponder.touchmap.classes;
 import android.content.Context;
 
 import android.content.SharedPreferences;
+import android.os.Handler;
+import android.os.Looper;
+import android.widget.Toast;
 import android.media.AudioAttributes;
 import android.media.SoundPool;
 import android.speech.tts.TextToSpeech;
@@ -60,6 +63,15 @@ public class AudioClient implements TextToSpeech.OnInitListener {
 	private TextToSpeech tts;
 	private boolean isTtsReady = false;
 	private Locale speechLocale = null;
+	/** Samsung's own engine. Since Android 15 / One UI 7 it only speaks for Samsung apps: for any other
+	 * app the phone silently switches to Google's engine, so choosing it here would mislead. It is
+	 * left out of the list in Settings, and a saved choice of it counts as the system default. */
+	public static final String SAMSUNG_ENGINE = "com.samsung.SMT";
+
+	// Package of the speech engine the user picked in Settings; null = the system default engine,
+	// which is also the one TalkBack speaks with.
+	private String enginePackage = null;
+	private boolean engineChosenByUser = false;
 
 	/**
 	 * Speaks in the app's language rather than whatever the engine's default is: otherwise a Persian
@@ -79,14 +91,62 @@ public class AudioClient implements TextToSpeech.OnInitListener {
 			int r = tts.setLanguage(speechLocale);
 			Log.d(TAG, "TTS language set to " + speechLocale + " (result " + r + "), engine now " + tts.getLanguage());
 		}
-		else Log.w(TAG, "No TTS voice for " + speechLocale + ", keeping the engine default");
+		else {
+			Log.w(TAG, "No TTS voice for " + speechLocale + ", keeping the engine default");
+			// Only said when the user picked this engine themselves: with the system default the
+			// app has always just kept the engine's own language.
+			if (engineChosenByUser) toast(context.getString(R.string.tts_engine_language_missing,
+					engineLabel(), speechLocale.getDisplayLanguage(speechLocale)));
+		}
+	}
+
+	private void toast(String text) {
+		new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, text, Toast.LENGTH_LONG).show());
+	}
+
+	private String engineLabel() {
+		if (tts != null && tts.getDefaultEngine() != null) {
+			String pkg = enginePackage != null ? enginePackage : tts.getDefaultEngine();
+			try {
+				return context.getPackageManager().getApplicationLabel(
+						context.getPackageManager().getApplicationInfo(pkg, 0)).toString();
+			} catch (Exception e) {
+				return pkg;
+			}
+		}
+		return "";
+	}
+
+	/**
+	 * Switches to another speech engine (the package name from Settings, or null/"" for the system
+	 * default). The old engine is stopped and shut down and the new one picks up the language and
+	 * speech rate again once it has started.
+	 */
+	public synchronized void setEngine(String packageName) {
+		String wanted = packageName == null || packageName.isEmpty() || SAMSUNG_ENGINE.equals(packageName) ? null : packageName;
+		if (java.util.Objects.equals(wanted, enginePackage) && tts != null) return;
+		enginePackage = wanted;
+		engineChosenByUser = wanted != null;
+		restartTts();
+	}
+
+	private synchronized void restartTts() {
+		isTtsReady = false;
+		if (tts != null) {
+			tts.stop();
+			tts.shutdown();
+		}
+		tts = enginePackage == null ? new TextToSpeech(context, this) : new TextToSpeech(context, this, enginePackage);
 	}
 
 	public AudioClient(Context context) {
 		this.context = context;
 
-		// Initialize the TTS engine
-		tts = new TextToSpeech(context, this);
+		// Initialize the TTS engine: the one chosen in Settings, else the system default
+		String chosen = PreferenceManager.getDefaultSharedPreferences(context).getString("tts_engine", "");
+		enginePackage = chosen == null || chosen.isEmpty() || SAMSUNG_ENGINE.equals(chosen) ? null : chosen;
+		engineChosenByUser = enginePackage != null;
+		tts = enginePackage == null ? new TextToSpeech(context, this) : new TextToSpeech(context, this, enginePackage);
 
 		// load sounds — Accessibility usage so every SoundPool effect follows the Accessibility
 		// volume (the one a TalkBack/low-vision user actually adjusts) instead of Media volume.
@@ -188,6 +248,16 @@ public class AudioClient implements TextToSpeech.OnInitListener {
 			});
 		} else {
 			Log.e(TAG, "Cannot initialize TTS");
+			if (enginePackage != null) {
+				// The chosen engine will not start (uninstalled, disabled, broken): fall back to the
+				// system default so the app is never left without speech.
+				String failed = engineLabel();
+				enginePackage = null;
+				engineChosenByUser = false;
+				PreferenceManager.getDefaultSharedPreferences(context).edit().putString("tts_engine", "").apply();
+				toast(context.getString(R.string.tts_engine_failed, failed));
+				restartTts();
+			}
 		}
 	}
 

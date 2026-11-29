@@ -581,4 +581,10 @@
     <string name="hint_longitude">خط الطول</string>
     <string name="error_invalid_latitude">يجب أن يكون خط العرض رقمًا بين -90 و90.</string>
     <string name="error_invalid_longitude">يجب أن يكون خط الطول رقمًا بين -180 و180.</string>
+    <string name="tts_engine_title">محرك الكلام</string>
+    <string name="tts_engine_default">افتراضي النظام (المحرك الذي يستخدمه TalkBack)</string>
+    <string name="tts_engine_language_missing">محرك الكلام %1$s ليس لديه صوت للغة %2$s. سيستمر في التحدث بلغته الافتراضية.</string>
+    <string name="tts_engine_failed">تعذّر تشغيل محرك الكلام %1$s. سيتم استخدام الافتراضي للنظام.</string>
+    <string name="filter_select_all">تحديد الكل</string>
+    <string name="filter_clear_all">مسح الكل</string>
 </resources>

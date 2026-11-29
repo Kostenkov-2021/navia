@@ -16,6 +16,14 @@
             app:iconSpaceReserved="false"/>
 
         <ListPreference
+            app:defaultValue=""
+            app:key="tts_engine"
+            app:title="@string/tts_engine_title"
+            app:summary="%s"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false"/>
+
+        <ListPreference
             app:defaultValue="system"
             app:entries="@array/theme_names"
             app:entryValues="@array/theme_values"

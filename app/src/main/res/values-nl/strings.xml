@@ -580,4 +580,10 @@
     <string name="hint_longitude">Lengtegraad</string>
     <string name="error_invalid_latitude">De breedtegraad moet een getal tussen -90 en 90 zijn.</string>
     <string name="error_invalid_longitude">De lengtegraad moet een getal tussen -180 en 180 zijn.</string>
+    <string name="tts_engine_title">Spraakengine</string>
+    <string name="tts_engine_default">Systeemstandaard (de engine die TalkBack gebruikt)</string>
+    <string name="tts_engine_language_missing">De spraakengine %1$s heeft geen stem voor %2$s. Hij blijft in zijn eigen standaardtaal spreken.</string>
+    <string name="tts_engine_failed">De spraakengine %1$s kon niet worden gestart. De systeemstandaard wordt gebruikt.</string>
+    <string name="filter_select_all">Alles selecteren</string>
+    <string name="filter_clear_all">Alles wissen</string>
 </resources>

@@ -581,4 +581,10 @@
     <string name="hint_longitude">Długość geograficzna</string>
     <string name="error_invalid_latitude">Szerokość geograficzna musi być liczbą od -90 do 90.</string>
     <string name="error_invalid_longitude">Długość geograficzna musi być liczbą od -180 do 180.</string>
+    <string name="tts_engine_title">Silnik mowy</string>
+    <string name="tts_engine_default">Domyślny systemowy (silnik używany przez TalkBack)</string>
+    <string name="tts_engine_language_missing">Silnik mowy %1$s nie ma głosu dla języka %2$s. Nadal mówi swoim domyślnym językiem.</string>
+    <string name="tts_engine_failed">Nie udało się uruchomić silnika mowy %1$s. Używany jest domyślny systemowy.</string>
+    <string name="filter_select_all">Zaznacz wszystko</string>
+    <string name="filter_clear_all">Odznacz wszystko</string>
 </resources>

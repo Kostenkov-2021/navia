@@ -581,4 +581,10 @@
     <string name="hint_longitude">देशांतर</string>
     <string name="error_invalid_latitude">अक्षांश -90 और 90 के बीच की संख्या होनी चाहिए।</string>
     <string name="error_invalid_longitude">देशांतर -180 और 180 के बीच की संख्या होनी चाहिए।</string>
+    <string name="tts_engine_title">स्पीच इंजन</string>
+    <string name="tts_engine_default">सिस्टम डिफ़ॉल्ट (वही इंजन जिसे TalkBack इस्तेमाल करता है)</string>
+    <string name="tts_engine_language_missing">स्पीच इंजन %1$s के पास %2$s के लिए कोई आवाज़ नहीं है। यह अपनी डिफ़ॉल्ट भाषा में बोलता रहेगा।</string>
+    <string name="tts_engine_failed">स्पीच इंजन %1$s शुरू नहीं हो सका। सिस्टम डिफ़ॉल्ट इस्तेमाल किया जा रहा है।</string>
+    <string name="filter_select_all">सभी चुनें</string>
+    <string name="filter_clear_all">सभी साफ़ करें</string>
 </resources>

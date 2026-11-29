@@ -581,4 +581,10 @@
     <string name="hint_longitude">Довгота</string>
     <string name="error_invalid_latitude">Широта має бути числом від -90 до 90.</string>
     <string name="error_invalid_longitude">Довгота має бути числом від -180 до 180.</string>
+    <string name="tts_engine_title">Рушій мовлення</string>
+    <string name="tts_engine_default">Системний за замовчуванням (рушій, який використовує TalkBack)</string>
+    <string name="tts_engine_language_missing">Рушій мовлення %1$s не має голосу для мови %2$s. Він і далі говорить своєю мовою за замовчуванням.</string>
+    <string name="tts_engine_failed">Не вдалося запустити рушій мовлення %1$s. Використовується системний за замовчуванням.</string>
+    <string name="filter_select_all">Вибрати все</string>
+    <string name="filter_clear_all">Зняти все</string>
 </resources>

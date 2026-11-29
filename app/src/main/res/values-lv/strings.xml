@@ -569,4 +569,10 @@
     <string name="hint_longitude">Garums</string>
     <string name="error_invalid_latitude">Platumam jābūt skaitlim no -90 līdz 90.</string>
     <string name="error_invalid_longitude">Garumam jābūt skaitlim no -180 līdz 180.</string>
+    <string name="tts_engine_title">Runas dzinējs</string>
+    <string name="tts_engine_default">Sistēmas noklusējums (dzinējs, ko izmanto TalkBack)</string>
+    <string name="tts_engine_language_missing">Runas dzinējam %1$s nav balss valodai %2$s. Tas turpina runāt savā noklusējuma valodā.</string>
+    <string name="tts_engine_failed">Neizdevās palaist runas dzinēju %1$s. Tiek izmantots sistēmas noklusējums.</string>
+    <string name="filter_select_all">Atlasīt visu</string>
+    <string name="filter_clear_all">Notīrīt visu</string>
 </resources>

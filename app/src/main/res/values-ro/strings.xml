@@ -569,4 +569,10 @@
     <string name="hint_longitude">Longitudine</string>
     <string name="error_invalid_latitude">Latitudinea trebuie să fie un număr între -90 și 90.</string>
     <string name="error_invalid_longitude">Longitudinea trebuie să fie un număr între -180 și 180.</string>
+    <string name="tts_engine_title">Motor de vorbire</string>
+    <string name="tts_engine_default">Implicit al sistemului (motorul folosit de TalkBack)</string>
+    <string name="tts_engine_language_missing">Motorul de vorbire %1$s nu are voce pentru %2$s. Continuă să vorbească în limba sa implicită.</string>
+    <string name="tts_engine_failed">Motorul de vorbire %1$s nu a putut porni. Se folosește cel implicit al sistemului.</string>
+    <string name="filter_select_all">Selectează tot</string>
+    <string name="filter_clear_all">Șterge tot</string>
 </resources>

@@ -569,4 +569,10 @@
     <string name="hint_longitude">Zemepisná dĺžka</string>
     <string name="error_invalid_latitude">Zemepisná šírka musí byť číslo od -90 do 90.</string>
     <string name="error_invalid_longitude">Zemepisná dĺžka musí byť číslo od -180 do 180.</string>
+    <string name="tts_engine_title">Hlasový modul</string>
+    <string name="tts_engine_default">Predvolený systémový (modul, ktorý používa TalkBack)</string>
+    <string name="tts_engine_language_missing">Hlasový modul %1$s nemá hlas pre jazyk %2$s. Hovorí ďalej vo svojom predvolenom jazyku.</string>
+    <string name="tts_engine_failed">Hlasový modul %1$s sa nepodarilo spustiť. Používa sa predvolený systémový.</string>
+    <string name="filter_select_all">Vybrať všetko</string>
+    <string name="filter_clear_all">Zrušiť výber</string>
 </resources>

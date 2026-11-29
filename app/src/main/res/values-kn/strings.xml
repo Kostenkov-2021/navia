@@ -581,4 +581,10 @@
     <string name="hint_longitude">ರೇಖಾಂಶ</string>
     <string name="error_invalid_latitude">ಅಕ್ಷಾಂಶವು -90 ಮತ್ತು 90 ರ ನಡುವಿನ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು.</string>
     <string name="error_invalid_longitude">ರೇಖಾಂಶವು -180 ಮತ್ತು 180 ರ ನಡುವಿನ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು.</string>
+    <string name="tts_engine_title">ಸ್ಪೀಚ್ ಎಂಜಿನ್</string>
+    <string name="tts_engine_default">ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್ (TalkBack ಬಳಸುವ ಎಂಜಿನ್)</string>
+    <string name="tts_engine_language_missing">ಸ್ಪೀಚ್ ಎಂಜಿನ್ %1$s ಗೆ %2$s ಗಾಗಿ ಧ್ವನಿ ಇಲ್ಲ. ಅದು ತನ್ನ ಡೀಫಾಲ್ಟ್ ಭಾಷೆಯಲ್ಲಿ ಮಾತನಾಡುವುದನ್ನು ಮುಂದುವರಿಸುತ್ತದೆ.</string>
+    <string name="tts_engine_failed">ಸ್ಪೀಚ್ ಎಂಜಿನ್ %1$s ಅನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ. ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್ ಬಳಸಲಾಗುತ್ತಿದೆ.</string>
+    <string name="filter_select_all">ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="filter_clear_all">ಎಲ್ಲವನ್ನೂ ತೆರವುಗೊಳಿಸಿ</string>
 </resources>

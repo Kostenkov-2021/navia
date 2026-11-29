@@ -581,4 +581,10 @@
     <string name="hint_longitude">طول جغرافیایی</string>
     <string name="error_invalid_latitude">عرض جغرافیایی باید عددی بین -90 و 90 باشد.</string>
     <string name="error_invalid_longitude">طول جغرافیایی باید عددی بین -180 و 180 باشد.</string>
+    <string name="tts_engine_title">موتور گفتار</string>
+    <string name="tts_engine_default">پیش‌فرض سیستم (موتوری که TalkBack استفاده می‌کند)</string>
+    <string name="tts_engine_language_missing">موتور گفتار %1$s برای %2$s صدایی ندارد. به زبان پیش‌فرض خودش به صحبت ادامه می‌دهد.</string>
+    <string name="tts_engine_failed">موتور گفتار %1$s راه‌اندازی نشد. پیش‌فرض سیستم استفاده می‌شود.</string>
+    <string name="filter_select_all">انتخاب همه</string>
+    <string name="filter_clear_all">پاک کردن همه</string>
 </resources>

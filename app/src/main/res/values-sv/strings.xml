@@ -569,4 +569,10 @@
     <string name="hint_longitude">Longitud</string>
     <string name="error_invalid_latitude">Latituden måste vara ett tal mellan -90 och 90.</string>
     <string name="error_invalid_longitude">Longituden måste vara ett tal mellan -180 och 180.</string>
+    <string name="tts_engine_title">Talmotor</string>
+    <string name="tts_engine_default">Systemstandard (motorn som TalkBack använder)</string>
+    <string name="tts_engine_language_missing">Talmotorn %1$s har ingen röst för %2$s. Den fortsätter att tala på sitt eget standardspråk.</string>
+    <string name="tts_engine_failed">Det gick inte att starta talmotorn %1$s. Systemstandarden används.</string>
+    <string name="filter_select_all">Markera alla</string>
+    <string name="filter_clear_all">Avmarkera alla</string>
 </resources>

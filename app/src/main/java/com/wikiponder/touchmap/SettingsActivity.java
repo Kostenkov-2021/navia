@@ -15,6 +15,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceManager;
 
+import com.wikiponder.touchmap.classes.AudioClient;
 import com.wikiponder.touchmap.classes.CrashReporting;
 import com.wikiponder.touchmap.classes.db.OSMDatabaseHelper;
 import com.wikiponder.touchmap.classes.ui.EdgeToEdgeActionBar;
@@ -139,6 +140,8 @@ implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {
 				return true;
 			});
 			
+			setUpSpeechEngineChoice();
+
 			// light / dark / follow the device; AppCompat recreates the running activities
 			findPreference("theme_preference").setOnPreferenceChangeListener((preference, newValue) -> {
 				MyApplication.applyTheme((String) newValue);
@@ -159,6 +162,32 @@ implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {
 						.setPositiveButton(R.string.delete_all_maps_confirm_yes, (d, w) -> deleteAllMaps())
 						.setNegativeButton(R.string.delete_all_maps_confirm_no, null)
 						.show();
+				return true;
+			});
+		}
+
+		/** Fills the speech engine list with the system default (the engine TalkBack uses too) and
+		 * every text-to-speech engine installed, and switches the app's own speech when it changes. */
+		private void setUpSpeechEngineChoice() {
+			androidx.preference.ListPreference pref = findPreference("tts_engine");
+			if (pref == null) return;
+			android.content.pm.PackageManager pm = requireContext().getPackageManager();
+			java.util.List<CharSequence> names = new java.util.ArrayList<>();
+			java.util.List<CharSequence> values = new java.util.ArrayList<>();
+			names.add(getString(R.string.tts_engine_default));
+			values.add("");
+			for (android.content.pm.ResolveInfo info : pm.queryIntentServices(
+					new android.content.Intent("android.intent.action.TTS_SERVICE"), 0)) {
+				if (info.serviceInfo == null || AudioClient.SAMSUNG_ENGINE.equals(info.serviceInfo.packageName)) continue;
+				names.add(info.loadLabel(pm));
+				values.add(info.serviceInfo.packageName);
+			}
+			pref.setEntries(names.toArray(new CharSequence[0]));
+			pref.setEntryValues(values.toArray(new CharSequence[0]));
+			// A saved engine that was uninstalled since: show the default instead of an empty summary.
+			if (!values.contains(pref.getValue())) pref.setValue("");
+			pref.setOnPreferenceChangeListener((preference, newValue) -> {
+				MyApplication.getAudioClient(requireContext()).setEngine((String) newValue);
 				return true;
 			});
 		}

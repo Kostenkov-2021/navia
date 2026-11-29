@@ -569,4 +569,10 @@
     <string name="hint_longitude">Ilguma</string>
     <string name="error_invalid_latitude">Platuma turi būti skaičius nuo -90 iki 90.</string>
     <string name="error_invalid_longitude">Ilguma turi būti skaičius nuo -180 iki 180.</string>
+    <string name="tts_engine_title">Kalbos variklis</string>
+    <string name="tts_engine_default">Sistemos numatytasis (variklis, kurį naudoja „TalkBack“)</string>
+    <string name="tts_engine_language_missing">Kalbos variklis %1$s neturi balso kalbai %2$s. Jis toliau kalba savo numatytąja kalba.</string>
+    <string name="tts_engine_failed">Nepavyko paleisti kalbos variklio %1$s. Naudojamas sistemos numatytasis.</string>
+    <string name="filter_select_all">Pasirinkti viską</string>
+    <string name="filter_clear_all">Išvalyti viską</string>
 </resources>

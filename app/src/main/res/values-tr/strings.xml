@@ -581,4 +581,10 @@
     <string name="hint_longitude">Boylam</string>
     <string name="error_invalid_latitude">Enlem -90 ile 90 arasında bir sayı olmalıdır.</string>
     <string name="error_invalid_longitude">Boylam -180 ile 180 arasında bir sayı olmalıdır.</string>
+    <string name="tts_engine_title">Konuşma motoru</string>
+    <string name="tts_engine_default">Sistem varsayılanı (TalkBack\'in kullandığı motor)</string>
+    <string name="tts_engine_language_missing">%1$s konuşma motorunun %2$s için sesi yok. Kendi varsayılan dilinde konuşmaya devam eder.</string>
+    <string name="tts_engine_failed">%1$s konuşma motoru başlatılamadı. Sistem varsayılanı kullanılıyor.</string>
+    <string name="filter_select_all">Tümünü seç</string>
+    <string name="filter_clear_all">Tümünü temizle</string>
 </resources>

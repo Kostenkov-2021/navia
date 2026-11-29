@@ -94,6 +94,24 @@ public class FilterDialog {
 			boxes.put(entry.getKey(), box);
 		}
 
+		final AlertDialog[] dialogHolder = new AlertDialog[1];
+		// "Show selected" with nothing selected would hide every element, so it is only enabled while
+		// at least one category is checked.
+		Runnable updateShowSelected = () -> {
+			if (dialogHolder[0] == null) return;
+			boolean any = false;
+			for (CheckBox b : boxes.values()) any |= b.isChecked();
+			android.widget.Button positive = dialogHolder[0].getButton(AlertDialog.BUTTON_POSITIVE);
+			if (positive != null) positive.setEnabled(any);
+		};
+		for (CheckBox b : boxes.values()) b.setOnCheckedChangeListener((v, checked) -> updateShowSelected.run());
+		content.findViewById(R.id.filter_select_all).setOnClickListener(v -> {
+			for (CheckBox b : boxes.values()) b.setChecked(true);
+		});
+		content.findViewById(R.id.filter_clear_all).setOnClickListener(v -> {
+			for (CheckBox b : boxes.values()) b.setChecked(false);
+		});
+
 		AlertDialog.Builder builder = new AlertDialog.Builder(context);
 		builder.setTitle(R.string.filter_dialog_title);
 		builder.setView(content);
@@ -115,7 +133,10 @@ public class FilterDialog {
 		// than leaving an invisible text filter still narrowing the map.
 		builder.setNegativeButton(R.string.filter_show_all, (dialog, which) -> listener.onShowAll());
 
-		builder.create().show();
+		AlertDialog dialog = builder.create();
+		dialogHolder[0] = dialog;
+		dialog.setOnShowListener(d -> updateShowSelected.run());
+		dialog.show();
 	}
 
 	/** The keyword field's contents, or null if blank — see {@link FilterDialogListener}. */

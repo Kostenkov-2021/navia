@@ -580,4 +580,10 @@
     <string name="hint_longitude">Pituusaste</string>
     <string name="error_invalid_latitude">Leveysasteen on oltava luku väliltä -90 - 90.</string>
     <string name="error_invalid_longitude">Pituusasteen on oltava luku väliltä -180 - 180.</string>
+    <string name="tts_engine_title">Puhemoottori</string>
+    <string name="tts_engine_default">Järjestelmän oletus (TalkBackin käyttämä moottori)</string>
+    <string name="tts_engine_language_missing">Puhemoottorilla %1$s ei ole ääntä kielelle %2$s. Se puhuu edelleen oletuskielellään.</string>
+    <string name="tts_engine_failed">Puhemoottoria %1$s ei voitu käynnistää. Käytetään järjestelmän oletusta.</string>
+    <string name="filter_select_all">Valitse kaikki</string>
+    <string name="filter_clear_all">Tyhjennä kaikki</string>
 </resources>
